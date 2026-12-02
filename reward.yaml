@@ -1,6 +1,6 @@
 #Mercury
 #10007
-#更新时间: 2026-11-30 14:53:28
+#更新时间: 2026-12-01 12:30:18
 payload:
 - DOMAIN,0.jump.shinyalto.pro
 - DOMAIN,0.r.msn.com
@@ -306,7 +306,6 @@ payload:
 - DOMAIN,acceptable.a-ads.com
 - DOMAIN,accidentadvicehelpline.co.uk
 - DOMAIN,accounts.doubleclick.net
-- DOMAIN,accruewell.pro
 - DOMAIN,acd.op.hicloud.com
 - DOMAIN,acd.op.hihonorcloud.com
 - DOMAIN,acdn.adnxs-simple.com
@@ -4162,6 +4161,7 @@ payload:
 - DOMAIN,analytics.concorsicartoonito.it
 - DOMAIN,analytics.console.aws.a2z.com
 - DOMAIN,analytics.corusent.com
+- DOMAIN,analytics.csasecurityapp.com
 - DOMAIN,analytics.data.lloydsbankinggroup.com
 - DOMAIN,analytics.digi8.vn
 - DOMAIN,analytics.digital-metric.com
@@ -5520,6 +5520,7 @@ payload:
 - DOMAIN,bricks.e.qq.com
 - DOMAIN,bridgeoos.com
 - DOMAIN,bright-yieldenance.pro
+- DOMAIN,brightcapitgate-pro.pages.dev
 - DOMAIN,brightkeepsomery.pro
 - DOMAIN,brightpathora.pro
 - DOMAIN,britwealth.pro
@@ -5647,11 +5648,10 @@ payload:
 - DOMAIN,caixin.adsame.com
 - DOMAIN,caixinimg.adsame.com
 - DOMAIN,cal.meizu.com
+- DOMAIN,calabvent-pro.pages.dev
 - DOMAIN,call-ad-network-api.marchex.com
 - DOMAIN,campaign.ad-brix.com
 - DOMAIN,campaign.adobe.com
-- DOMAIN,candor-dividholden.pro
-- DOMAIN,candordividholden-uk.pro
 - DOMAIN,canvas.gdt.qq.com
 - DOMAIN,capcityadvcom.112.2o7.net
 - DOMAIN,capcityadvcom.122.2o7.net
@@ -6025,7 +6025,6 @@ payload:
 - DOMAIN,click1forhz.adsmogo.com
 - DOMAIN,click2forhz.adsmogo.com
 - DOMAIN,click3forhz.adsmogo.com
-- DOMAIN,click4.pro
 - DOMAIN,clickc.admaster.com.cn
 - DOMAIN,clickjs.cnzz.com
 - DOMAIN,clickwallads.s3.amazonaws.com
@@ -6118,7 +6117,6 @@ payload:
 - DOMAIN,config.unityads.unity3d.com
 - DOMAIN,config.unityads.unitychina.cn
 - DOMAIN,configv2.unityads.unity3d.com
-- DOMAIN,confirmation-advanced-reserv538926.com
 - DOMAIN,congnb.analytics.saas-vn.network
 - DOMAIN,connect.247media.ads.link4ads.com
 - DOMAIN,connect.play.aiseet.atianqi.com
@@ -6346,7 +6344,6 @@ payload:
 - DOMAIN,delivery05.ad4game.com
 - DOMAIN,delivery06.ad4game.com
 - DOMAIN,deltacoregpt.pro
-- DOMAIN,deltanzio-pro-760.com
 - DOMAIN,demo.adsame.com
 - DOMAIN,demo.adsparc.net
 - DOMAIN,demo.stickyadstv.com
@@ -6793,7 +6790,6 @@ payload:
 - DOMAIN,finetorexsystem.pro
 - DOMAIN,finterra-tech.pro
 - DOMAIN,finterrabe.pro
-- DOMAIN,finzy7-ad49.sbs
 - DOMAIN,finzy9-ad37.sbs
 - DOMAIN,fioronexo.pro
 - DOMAIN,fireads.online
@@ -7132,7 +7128,6 @@ payload:
 - DOMAIN,hj67fadszx.appspot.com
 - DOMAIN,hk.adserver.yahoo.com
 - DOMAIN,hk.napi.ucweb.com
-- DOMAIN,hl1n.pro
 - DOMAIN,hlnreport365.pro
 - DOMAIN,hlrcv.stage.adobe.com
 - DOMAIN,hm.baidu.com
@@ -8455,7 +8450,6 @@ payload:
 - DOMAIN,owads.audioadx.com
 - DOMAIN,owl.proadscdn.com
 - DOMAIN,ox-d.hypeads.org
-- DOMAIN,oxvurilzsoftware-pro.pages.dev
 - DOMAIN,ozarixtrade5pro.com
 - DOMAIN,p.ad.gt
 - DOMAIN,p.admaster.com.cn
@@ -10441,13 +10435,13 @@ payload:
 - DOMAIN,testad.hot-mob.com
 - DOMAIN,tex.ero-advertising.com
 - DOMAIN,text-link-ads.com
-- DOMAIN,textads.biz
 - DOMAIN,textads.madisonavenue.com
 - DOMAIN,textads.sexmoney.com
 - DOMAIN,textlink.simba.taobao.com
 - DOMAIN,tf.360.cn
 - DOMAIN,tgw-masdk.3g.qq.com
 - DOMAIN,tgw-sasdk.3g.qq.com
+- DOMAIN,thalvoxboost-click.pages.dev
 - DOMAIN,theadsparks.com
 - DOMAIN,theadvertiser.us.intellitxt.com
 - DOMAIN,thind.unityads.unity3d.com
@@ -10680,6 +10674,7 @@ payload:
 - DOMAIN,trk.superads.cn
 - DOMAIN,trkprod.upst86.com
 - DOMAIN,trourted.pro
+- DOMAIN,truly1-ad63.cfd
 - DOMAIN,trusteangpt-ch.pro
 - DOMAIN,ts.amazon-adsystem.com
 - DOMAIN,tsdflsdk.cypcb.net
@@ -10733,6 +10728,7 @@ payload:
 - DOMAIN,ua-myfitnesspal.adsbynimbus.com
 - DOMAIN,ua.supersonicads.com
 - DOMAIN,uac.advertising.com
+- DOMAIN,uads.cc
 - DOMAIN,uapi-ads.vivo.com.cn
 - DOMAIN,uapi.ads.heytapmobi.com
 - DOMAIN,uapi.ads.oppomobile.com
@@ -11581,7 +11577,6 @@ payload:
 - DOMAIN,www.a2uu36g43l.download
 - DOMAIN,www.aata.ero-advertising.com
 - DOMAIN,www.accidentadvicehelpline.co.uk
-- DOMAIN,www.accruewell.pro
 - DOMAIN,www.acspaces.ero-advertising.com
 - DOMAIN,www.acunai-tr.pro
 - DOMAIN,www.ad-center.com
@@ -11835,6 +11830,7 @@ payload:
 - DOMAIN,www.brainedcorednod.pro
 - DOMAIN,www.breakingless.pro
 - DOMAIN,www.bright-yieldenance.pro
+- DOMAIN,www.brightcapitgate-pro.pages.dev
 - DOMAIN,www.brightkeepsomery.pro
 - DOMAIN,www.brightpathora.pro
 - DOMAIN,www.brightstardv.pro
@@ -11849,8 +11845,7 @@ payload:
 - DOMAIN,www.buylike.pro
 - DOMAIN,www.bybymey.pro
 - DOMAIN,www.cadvision.com
-- DOMAIN,www.candor-dividholden.pro
-- DOMAIN,www.candordividholden-uk.pro
+- DOMAIN,www.calabvent-pro.pages.dev
 - DOMAIN,www.cash4downloads.com
 - DOMAIN,www.cata.ero-advertising.com
 - DOMAIN,www.cbcless.pro
@@ -11885,7 +11880,6 @@ payload:
 - DOMAIN,www.cnzz.com
 - DOMAIN,www.codeads.com
 - DOMAIN,www.coin-ad.com
-- DOMAIN,www.confirmation-advanced-reserv538926.com
 - DOMAIN,www.contextuads.com
 - DOMAIN,www.cool-downloads.com
 - DOMAIN,www.cool-downloads.net
@@ -11923,7 +11917,6 @@ payload:
 - DOMAIN,www.dctrk.datedeskads.com
 - DOMAIN,www.deft-thriftovane.pro
 - DOMAIN,www.deltacoregpt.pro
-- DOMAIN,www.deltanzio-pro-760.com
 - DOMAIN,www.deta.ero-advertising.com
 - DOMAIN,www.devout-check-pass.base44.app
 - DOMAIN,www.dewcoreaj.pro
@@ -12008,7 +12001,6 @@ payload:
 - DOMAIN,www.finetorexsystem.pro
 - DOMAIN,www.finterra-tech.pro
 - DOMAIN,www.finterrabe.pro
-- DOMAIN,www.finzy7-ad49.sbs
 - DOMAIN,www.finzy9-ad37.sbs
 - DOMAIN,www.fioronexo.pro
 - DOMAIN,www.fireads.online
@@ -12083,7 +12075,6 @@ payload:
 - DOMAIN,www.helmvoradvisors.store
 - DOMAIN,www.hightrafficads.com
 - DOMAIN,www.hit-counter-download.com
-- DOMAIN,www.hl1n.pro
 - DOMAIN,www.hlnreport365.pro
 - DOMAIN,www.hodnotmarrecenze.pro
 - DOMAIN,www.homecoveika.pro
@@ -12274,7 +12265,6 @@ payload:
 - DOMAIN,www.osharesinvest-ca.pro
 - DOMAIN,www.osharesinvest.pro
 - DOMAIN,www.ouroxiatrade.pro
-- DOMAIN,www.oxvurilzsoftware-pro.pages.dev
 - DOMAIN,www.ozarixtrade5pro.com
 - DOMAIN,www.pagepeel.ero-advertising.com
 - DOMAIN,www.pahygui.pro
@@ -12484,6 +12474,7 @@ payload:
 - DOMAIN,www.tex.ero-advertising.com
 - DOMAIN,www.text-link-ads.com
 - DOMAIN,www.textlinkads.com
+- DOMAIN,www.thalvoxboost-click.pages.dev
 - DOMAIN,www.thriftidom-uk.pro
 - DOMAIN,www.thriftivery.pro
 - DOMAIN,www.thumb.ero-advertising.com
@@ -12513,6 +12504,7 @@ payload:
 - DOMAIN,www.tripadvisor.approved-4797-vacations.online
 - DOMAIN,www.trourted.pro
 - DOMAIN,www.trueshelterju.pro
+- DOMAIN,www.truly1-ad63.cfd
 - DOMAIN,www.trusteangpt-ch.pro
 - DOMAIN,www.ttnet.yandex.com.tr
 - DOMAIN,www.turbonpregon.pro
@@ -12620,6 +12612,7 @@ payload:
 - DOMAIN,www.zhadstufa.shop
 - DOMAIN,www.zisdkb.naim-sounds.com
 - DOMAIN,www.zisdkb.stapleclassics.com
+- DOMAIN,www.zondagpt-click.pages.dev
 - DOMAIN,www.zoposai.pro
 - DOMAIN,www.zuhatyylyfy.pro
 - DOMAIN,www.zww.ero-advertising.com
@@ -12844,6 +12837,7 @@ payload:
 - DOMAIN,zisdkb.naim-sounds.com
 - DOMAIN,zisdkb.stapleclassics.com
 - DOMAIN,zlsdk.1rtb.net
+- DOMAIN,zondagpt-click.pages.dev
 - DOMAIN,zoposai.pro
 - DOMAIN,zs1.cnzz.com
 - DOMAIN,zs10.cnzz.com

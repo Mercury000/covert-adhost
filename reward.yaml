@@ -1,6 +1,6 @@
 #Mercury
 #10007
-#更新时间: 2026-12-02 20:17:33
+#更新时间: 2026-12-04 00:20:37
 payload:
 - DOMAIN,0.jump.shinyalto.pro
 - DOMAIN,0.r.msn.com
@@ -214,7 +214,6 @@ payload:
 - DOMAIN,8gtest.bj2cu.u3.ucweb.com
 - DOMAIN,8le8le.com
 - DOMAIN,8live.mobi
-- DOMAIN,8uf0hn.prosocialadvisor.com
 - DOMAIN,9.jump.shinyalto.pro
 - DOMAIN,91.isafe.pro
 - DOMAIN,9308935.com
@@ -3862,6 +3861,8 @@ payload:
 - DOMAIN,advshield.goforandroid.com
 - DOMAIN,advt.webindia123.com
 - DOMAIN,advtrack.yicha.jp
+- DOMAIN,advtsrf.bond
+- DOMAIN,advtsrz.bond
 - DOMAIN,advwebtracking-cloud.advantech.com
 - DOMAIN,advwebtracking.advantech.com
 - DOMAIN,advzilla.com
@@ -4446,7 +4447,6 @@ payload:
 - DOMAIN,apac-sg-ad-track.aralego.com
 - DOMAIN,apac-tw-ad-track.aralego.com
 - DOMAIN,apac.rel.msn.com
-- DOMAIN,apeadvisor.com
 - DOMAIN,apex-ad.com
 - DOMAIN,aphookkensidah.pro
 - DOMAIN,api-05.com
@@ -5210,7 +5210,7 @@ payload:
 - DOMAIN,auctionads.net
 - DOMAIN,audio.ad
 - DOMAIN,auiopt.unityads.unity3d.com
-- DOMAIN,auredane-uk.pro
+- DOMAIN,aurea-ia.pro
 - DOMAIN,aurixa.pro
 - DOMAIN,auronix-tech.pro
 - DOMAIN,auroracapital.pro
@@ -5228,6 +5228,7 @@ payload:
 - DOMAIN,avazunativeads.com
 - DOMAIN,avelixio-pro.pages.dev
 - DOMAIN,avelixio.pro
+- DOMAIN,avera-ai.pro
 - DOMAIN,averatomatm.pro
 - DOMAIN,avoadsservices.com
 - DOMAIN,avoirentor-click.pages.dev
@@ -5639,6 +5640,7 @@ payload:
 - DOMAIN,cache.adviva.net
 - DOMAIN,cache.cnzz.com
 - DOMAIN,caclick.baidu.com
+- DOMAIN,cacophonyrun.pro
 - DOMAIN,cad.chosun.com
 - DOMAIN,cado.pro
 - DOMAIN,cadovn.pro
@@ -5655,6 +5657,7 @@ payload:
 - DOMAIN,canvas.gdt.qq.com
 - DOMAIN,capcityadvcom.112.2o7.net
 - DOMAIN,capcityadvcom.122.2o7.net
+- DOMAIN,capithavengpt-gb.pro
 - DOMAIN,carbonads.com
 - DOMAIN,carbonads.net
 - DOMAIN,care.help.360.cn
@@ -6452,6 +6455,7 @@ payload:
 - DOMAIN,doh.ptqy.gitv.tv
 - DOMAIN,dolphin-center.adsame.com
 - DOMAIN,dolu-yatirimotiv.pro
+- DOMAIN,doluyatirimotiv-tr.pro
 - DOMAIN,dorenzapelaria.pro
 - DOMAIN,dorquenal.pro
 - DOMAIN,doubleclick.com
@@ -6508,6 +6512,7 @@ payload:
 - DOMAIN,download3.123cw.cn
 - DOMAIN,download32.us.intellitxt.com
 - DOMAIN,download5s.com
+- DOMAIN,downloads.fmcgtp.com
 - DOMAIN,downloads.larivieracasino.com
 - DOMAIN,downloads.mytvandmovies.com
 - DOMAIN,downloads.pcsecurityshield.com
@@ -6563,7 +6568,6 @@ payload:
 - DOMAIN,dvb.pandora.xiaomi.com
 - DOMAIN,dw-collect.ksosoft.com
 - DOMAIN,dw-online.ksosoft.com
-- DOMAIN,dwf71n.angeltoursandadventure.com
 - DOMAIN,dyn.naiadsystems.com
 - DOMAIN,dyn.wps.cn
 - DOMAIN,dyna.agrantsem.com
@@ -6631,6 +6635,7 @@ payload:
 - DOMAIN,elmundeq.pro
 - DOMAIN,elmundery.pro
 - DOMAIN,elmundod.pro
+- DOMAIN,elmundodr.pro
 - DOMAIN,elmundois.pro
 - DOMAIN,em.baidu.com
 - DOMAIN,email-open.adtidy.net
@@ -6790,7 +6795,6 @@ payload:
 - DOMAIN,finetorexsystem.pro
 - DOMAIN,finterra-tech.pro
 - DOMAIN,finterrabe.pro
-- DOMAIN,finzy9-ad37.sbs
 - DOMAIN,fioronexo.pro
 - DOMAIN,fireads.online
 - DOMAIN,fireads.org
@@ -6849,6 +6853,7 @@ payload:
 - DOMAIN,framelasix-pro.com
 - DOMAIN,freakads.com
 - DOMAIN,free247downloads.com
+- DOMAIN,freneluxiris.pro
 - DOMAIN,fresdwindowa.pro
 - DOMAIN,front.aid-ad.jp
 - DOMAIN,frontier-toutiao.snssdk.com
@@ -6866,6 +6871,7 @@ payload:
 - DOMAIN,fun-adx.admaster.com.cn
 - DOMAIN,fun.adx.admaster.com.cn
 - DOMAIN,fundingchoicesmessages.google.com
+- DOMAIN,funnel-hr.pro
 - DOMAIN,furgoneta.pro
 - DOMAIN,fusion-iad-dev-clogs-eqbrmmvphc.elasticbeanstalk.com
 - DOMAIN,fusionads.net
@@ -6936,6 +6942,7 @@ payload:
 - DOMAIN,gdyn.veryfunnyads.com
 - DOMAIN,gecko-hl.snssdk.com
 - DOMAIN,gecko-lq.snssdk.com
+- DOMAIN,gederalgovernment-ng.pro
 - DOMAIN,geldronai-system.pro
 - DOMAIN,gemwin.mobi
 - DOMAIN,gen.alicdn.com
@@ -6956,6 +6963,7 @@ payload:
 - DOMAIN,get.optad360.io
 - DOMAIN,get.tutoads.tv
 - DOMAIN,getdispadsshop.com
+- DOMAIN,getguide.pro
 - DOMAIN,getmyads.com
 - DOMAIN,getmyads24.com
 - DOMAIN,getriksleadsnow.com
@@ -7103,7 +7111,6 @@ payload:
 - DOMAIN,hdj.baidu.com
 - DOMAIN,hdns.ksyun.com
 - DOMAIN,hdt.adx.admaster.com.cn
-- DOMAIN,headshopcandles.com
 - DOMAIN,health-partner.net
 - DOMAIN,heladsbno.com
 - DOMAIN,helmvoradvisors.store
@@ -7121,6 +7128,7 @@ payload:
 - DOMAIN,hijack.baidu.com
 - DOMAIN,hilltopads.net
 - DOMAIN,himediads.com
+- DOMAIN,hintyd.pro
 - DOMAIN,hipersushiads.com
 - DOMAIN,hippo.vlion.cn
 - DOMAIN,hiram.iad-03.braze.com
@@ -7476,7 +7484,6 @@ payload:
 - DOMAIN,it.erosadv.com
 - DOMAIN,itawnybrokej.pro
 - DOMAIN,item.mediav.com
-- DOMAIN,itsamatcha.pro
 - DOMAIN,itx4-secure.smartadserver.com
 - DOMAIN,itx4.smartadserver.com
 - DOMAIN,itx5-publicidad.smartadserver.com
@@ -7494,6 +7501,7 @@ payload:
 - DOMAIN,jadserve.postrelease.com
 - DOMAIN,jadserve.postrelease.com.akadns.net
 - DOMAIN,jaduremio.pro
+- DOMAIN,janacapital-pro.pages.dev
 - DOMAIN,janapi.jd.com
 - DOMAIN,jasnaskala.pro
 - DOMAIN,jasnybrzeg.pro
@@ -7614,6 +7622,7 @@ payload:
 - DOMAIN,kl.67it.com
 - DOMAIN,klendixio-app-pro.pages.dev
 - DOMAIN,kletlib.pro
+- DOMAIN,kofinance.pro
 - DOMAIN,kompasads.com
 - DOMAIN,kpstaticbj.wx.ckjr001.com
 - DOMAIN,kratuxil-tech.pro
@@ -7653,6 +7662,7 @@ payload:
 - DOMAIN,larepubblicery.pro
 - DOMAIN,larepubblicum.pro
 - DOMAIN,latam.adspecs.yahoo.com
+- DOMAIN,late-bread-b355.justinethad34686g-8ce.workers.dev
 - DOMAIN,launch.adserver.yahoo.com
 - DOMAIN,lavandbitsammet.pro
 - DOMAIN,lax1-ib.adnxs.com
@@ -7678,6 +7688,7 @@ payload:
 - DOMAIN,leadspring.cyou
 - DOMAIN,leadsynaptic.go2jump.org
 - DOMAIN,leadvision.digital
+- DOMAIN,ledger-update.gewingroup.com
 - DOMAIN,legjava.pro
 - DOMAIN,lendarance.pro
 - DOMAIN,lesoirmagy.pro
@@ -7782,7 +7793,6 @@ payload:
 - DOMAIN,luminaryvalorix-pro.pages.dev
 - DOMAIN,lupic.cdn.bcebos.com
 - DOMAIN,luzywuy.pro
-- DOMAIN,lvay56.prosocialadvisor.com
 - DOMAIN,m-adash.m.taobao.com
 - DOMAIN,m-hayakawa.ad.dev.nend.net
 - DOMAIN,m-vali.cp31.ott.cibntv.net
@@ -7958,6 +7968,7 @@ payload:
 - DOMAIN,memorifundaisoft.pro
 - DOMAIN,merchandise.opera-api.com
 - DOMAIN,meridwelladvisors.store
+- DOMAIN,meritexia.pro
 - DOMAIN,messaging.insurads.com
 - DOMAIN,metabet.api.areyouwatchingthis.com
 - DOMAIN,metabet.static.api.areyouwatchingthis.com
@@ -8223,8 +8234,6 @@ payload:
 - DOMAIN,newads.cmpnet.com
 - DOMAIN,newadserver.interfree.it
 - DOMAIN,newhold.pro
-- DOMAIN,newly3-ad78.cfd
-- DOMAIN,newly5-ad20.cfd
 - DOMAIN,news-flash.net
 - DOMAIN,news-l.play.cp81.ott.cibntv.net
 - DOMAIN,news-l.play.ott.video.qq.com
@@ -8250,6 +8259,7 @@ payload:
 - DOMAIN,nht-3.extreme-dm.com
 - DOMAIN,nhz.adwo.com
 - DOMAIN,nigeriagovernment.pro
+- DOMAIN,nimblegainwardory.pro
 - DOMAIN,nine-a.p.adnxs.com
 - DOMAIN,nivesh-paydex.pro
 - DOMAIN,nl-geo.cityads.com
@@ -8278,6 +8288,7 @@ payload:
 - DOMAIN,novoprinos.pro
 - DOMAIN,nowyswiat.pro
 - DOMAIN,noyadsquea.store
+- DOMAIN,npfv.pro
 - DOMAIN,ns-strategy.cdn.bcebos.com
 - DOMAIN,ns1.cnzz.com
 - DOMAIN,ns2.cnzz.com
@@ -8327,7 +8338,6 @@ payload:
 - DOMAIN,ocdn.adsterra.com
 - DOMAIN,ochnik.pro
 - DOMAIN,ocx.umeng.com
-- DOMAIN,odhqa7.prosocialadvisor.com
 - DOMAIN,oeeee.adsame.com
 - DOMAIN,of.inviziads.com
 - DOMAIN,ofeetles.pro
@@ -8856,6 +8866,7 @@ payload:
 - DOMAIN,ph-ad19.focalink.com
 - DOMAIN,ph-ad20.focalink.com
 - DOMAIN,ph-ad21.focalink.com
+- DOMAIN,pheira-voltreksc.pro
 - DOMAIN,phillateemis.iad-03.braze.com
 - DOMAIN,phoenixads.co.in
 - DOMAIN,phonesecure.mobi
@@ -8920,11 +8931,11 @@ payload:
 - DOMAIN,pluris-ai.pro
 - DOMAIN,pm-gateway.supersonicads.com
 - DOMAIN,pm.adsafeprotected.com
-- DOMAIN,pm8j0g.prosocialadvisor.com
 - DOMAIN,pmp-ad.cdn.bcebos.com
 - DOMAIN,pms.mb.qq.com
 - DOMAIN,pn1.adserver.yahoo.com
 - DOMAIN,pn2.adserver.yahoo.com
+- DOMAIN,pnff.pro
 - DOMAIN,pnrt-stsdk.vivo.com.cn
 - DOMAIN,pnrt.stsdk.vivo.com.cn
 - DOMAIN,pobierzteraz.mobi
@@ -8934,6 +8945,7 @@ payload:
 - DOMAIN,polanatrex.pro
 - DOMAIN,polavexpro-pl.pro
 - DOMAIN,policy.video.iqiyi.com
+- DOMAIN,polished-field-74f1.katrinewade555kpr3.workers.dev
 - DOMAIN,polymorphicads.jp
 - DOMAIN,pop-dev.ad4game.com
 - DOMAIN,pop.ero-advertising.com
@@ -9012,6 +9024,7 @@ payload:
 - DOMAIN,prod.pw.analytics.console.aws.a2z.com
 - DOMAIN,profile-api-prod-elb.53.localytics.com
 - DOMAIN,profit-lancor.pro
+- DOMAIN,profitevo-fundlex.pro
 - DOMAIN,profitexaluxeris.pro
 - DOMAIN,progressive.lp.mydas.mobi
 - DOMAIN,projectorreviews.advertserve.com
@@ -9024,7 +9037,6 @@ payload:
 - DOMAIN,propellerad.adk2x.com
 - DOMAIN,propellerads.com
 - DOMAIN,proprofitlab.pro
-- DOMAIN,prosocialadvisor.com
 - DOMAIN,protect.advancedcleaner.com
 - DOMAIN,proton-int.flurry.com
 - DOMAIN,proton.flurry.com
@@ -9120,6 +9132,7 @@ payload:
 - DOMAIN,qstore.inner.api.sj.360.cn
 - DOMAIN,quadro-digitale.pro
 - DOMAIN,quanjing.cnzz.com
+- DOMAIN,quanteliniv.pro
 - DOMAIN,quantexbelgica.pro
 - DOMAIN,quantexfinrevo.pro
 - DOMAIN,quantioxeo.pro
@@ -9151,6 +9164,7 @@ payload:
 - DOMAIN,radio.stickyadstv.com
 - DOMAIN,rads.msn.com
 - DOMAIN,rads.stackoverflow.com
+- DOMAIN,rahinlesime.pro
 - DOMAIN,rainewsark.pro
 - DOMAIN,rainewsoned.pro
 - DOMAIN,rainewsprod.pro
@@ -9268,6 +9282,7 @@ payload:
 - DOMAIN,rest.iad-01.braze.com
 - DOMAIN,rest.iad-03.braze.com
 - DOMAIN,return.adsame.com
+- DOMAIN,returnavity-app.pro
 - DOMAIN,reverso.refr.adgtw.orangeads.fr
 - DOMAIN,revolutaiadvisor.biz
 - DOMAIN,revoluttaxadvisory.com
@@ -9284,7 +9299,9 @@ payload:
 - DOMAIN,rmpad.imtt.qq.com
 - DOMAIN,roadsparad.store
 - DOMAIN,roimedia.advertserve.com
+- DOMAIN,romanexgpt-click.pages.dev
 - DOMAIN,romantic-lab-care-pro.base44.app
+- DOMAIN,romezio.pro
 - DOMAIN,rosemand.pro
 - DOMAIN,rotanev.iad-03.braze.com
 - DOMAIN,rotator.beginads.com
@@ -9601,6 +9618,8 @@ payload:
 - DOMAIN,sanme2.lanzoui.com
 - DOMAIN,sanme2.lanzoux.com
 - DOMAIN,sanme2.taisantech.com
+- DOMAIN,sanniolanterna.pro
+- DOMAIN,sanniovedetta.pro
 - DOMAIN,sapi.ads.oppomobile.com
 - DOMAIN,sargas.iad-03.braze.com
 - DOMAIN,saturn.appads.com
@@ -10016,6 +10035,7 @@ payload:
 - DOMAIN,sportingbeteur.adsrv.eacdn.com
 - DOMAIN,sportplus.pro
 - DOMAIN,spot-01.trackingpro.pro
+- DOMAIN,spotify.easybark-update.online
 - DOMAIN,sprout-ad.com
 - DOMAIN,sprout-ad.genieesspv.jp
 - DOMAIN,squirtatt15.sugar1818.net
@@ -10265,6 +10285,7 @@ payload:
 - DOMAIN,swa.gtimg.com
 - DOMAIN,swapadipex-ai.pro
 - DOMAIN,swapinomaxopt.pro
+- DOMAIN,swemgiadsnai.top
 - DOMAIN,sworkitads.herokuapp.com
 - DOMAIN,sx.adm.adeaz.com
 - DOMAIN,sy.flash.mytanwan.com
@@ -10513,6 +10534,7 @@ payload:
 - DOMAIN,tobidad.com
 - DOMAIN,token.api.kochava.com
 - DOMAIN,tokentact-2.pro
+- DOMAIN,tokumitoushikamu-click.pages.dev
 - DOMAIN,tongji-res1.meizu.com
 - DOMAIN,tongji.baidu.com
 - DOMAIN,tongji.bohe.cn
@@ -10784,6 +10806,7 @@ payload:
 - DOMAIN,union.gdtimg.com
 - DOMAIN,union.maccms.com
 - DOMAIN,union.sogou.com
+- DOMAIN,unionai.pro
 - DOMAIN,unionimage.baidu.com
 - DOMAIN,unionsug.baidu.com
 - DOMAIN,unitornaai.pro
@@ -11003,6 +11026,7 @@ payload:
 - DOMAIN,vela.iad-01.braze.com
 - DOMAIN,vellonaje.pro
 - DOMAIN,velmorino-it.pro
+- DOMAIN,velmorino.pro
 - DOMAIN,velotrade.pro
 - DOMAIN,veltrix-app.pro
 - DOMAIN,vena.native-ad.net
@@ -11036,6 +11060,7 @@ payload:
 - DOMAIN,videoads-cloud.rovio.com
 - DOMAIN,videoads.hotstar.com
 - DOMAIN,videoadstech.org
+- DOMAIN,videoleadsmachine.com
 - DOMAIN,videopush.baidu.com
 - DOMAIN,view.adjust.com
 - DOMAIN,view.admaster.com.cn
@@ -11571,7 +11596,6 @@ payload:
 - DOMAIN,www.4anners.ero-advertising.com
 - DOMAIN,www.4clicker.pro
 - DOMAIN,www.87rnv.solidrockadvertising.com
-- DOMAIN,www.8uf0hn.prosocialadvisor.com
 - DOMAIN,www.9ata.ero-advertising.com
 - DOMAIN,www.a.ero-advertising.com
 - DOMAIN,www.a2uu36g43l.download
@@ -11722,6 +11746,8 @@ payload:
 - DOMAIN,www.advertyz.com
 - DOMAIN,www.advexo-sk.com
 - DOMAIN,www.adview.cn
+- DOMAIN,www.advtsrf.bond
+- DOMAIN,www.advtsrz.bond
 - DOMAIN,www.adw.ero-advertising.com
 - DOMAIN,www.adwo.com
 - DOMAIN,www.adwpaces.ero-advertising.com
@@ -11752,7 +11778,6 @@ payload:
 - DOMAIN,www.angel-net-pro.base44.app
 - DOMAIN,www.anners.ero-advertising.com
 - DOMAIN,www.anoblufernys.pro
-- DOMAIN,www.apeadvisor.com
 - DOMAIN,www.api.axiatraders.com
 - DOMAIN,www.api.taboola.com
 - DOMAIN,www.apoyosocial.pro
@@ -11762,7 +11787,7 @@ payload:
 - DOMAIN,www.ataturkai.pro
 - DOMAIN,www.atendyrgrovic.pro
 - DOMAIN,www.atlassiancapital-ai.pro
-- DOMAIN,www.auredane-uk.pro
+- DOMAIN,www.aurea-ia.pro
 - DOMAIN,www.aurixa.pro
 - DOMAIN,www.auronix-tech.pro
 - DOMAIN,www.auroracapital.pro
@@ -11772,6 +11797,7 @@ payload:
 - DOMAIN,www.avast-downloads.com
 - DOMAIN,www.avelixio-pro.pages.dev
 - DOMAIN,www.avelixio.pro
+- DOMAIN,www.avera-ai.pro
 - DOMAIN,www.averatomatm.pro
 - DOMAIN,www.avnads.com
 - DOMAIN,www.avoadsservices.com
@@ -11844,8 +11870,10 @@ payload:
 - DOMAIN,www.buycheapadvertising.com
 - DOMAIN,www.buylike.pro
 - DOMAIN,www.bybymey.pro
+- DOMAIN,www.cacophonyrun.pro
 - DOMAIN,www.cadvision.com
 - DOMAIN,www.calabvent-pro.pages.dev
+- DOMAIN,www.capithavengpt-gb.pro
 - DOMAIN,www.cash4downloads.com
 - DOMAIN,www.cata.ero-advertising.com
 - DOMAIN,www.cbcless.pro
@@ -11929,6 +11957,7 @@ payload:
 - DOMAIN,www.dobreprogramy.pro
 - DOMAIN,www.dolanadserver.com
 - DOMAIN,www.dolu-yatirimotiv.pro
+- DOMAIN,www.doluyatirimotiv-tr.pro
 - DOMAIN,www.dorenzapelaria.pro
 - DOMAIN,www.dorquenal.pro
 - DOMAIN,www.doubleclick.com
@@ -11940,12 +11969,12 @@ payload:
 - DOMAIN,www.download.televisionfanatic.com
 - DOMAIN,www.download.weatherblink.com
 - DOMAIN,www.downloads-whatsapp.com
+- DOMAIN,www.downloads.fmcgtp.com
 - DOMAIN,www.dropped-click.com
 - DOMAIN,www.dsads123a.is-best.net
 - DOMAIN,www.dtta.ero-advertising.com
 - DOMAIN,www.ducatleigh-gardens.pro
 - DOMAIN,www.dunelavundyr.pro
-- DOMAIN,www.dwf71n.angeltoursandadventure.com
 - DOMAIN,www.dynamicedge-ai-pro.com
 - DOMAIN,www.e-hpaces.ero-advertising.com
 - DOMAIN,www.e-traffic.com
@@ -11962,6 +11991,7 @@ payload:
 - DOMAIN,www.elmundeq.pro
 - DOMAIN,www.elmundery.pro
 - DOMAIN,www.elmundod.pro
+- DOMAIN,www.elmundodr.pro
 - DOMAIN,www.elmundois.pro
 - DOMAIN,www.emperorgpt.pro
 - DOMAIN,www.engage-riksleads.com
@@ -12001,7 +12031,6 @@ payload:
 - DOMAIN,www.finetorexsystem.pro
 - DOMAIN,www.finterra-tech.pro
 - DOMAIN,www.finterrabe.pro
-- DOMAIN,www.finzy9-ad37.sbs
 - DOMAIN,www.fioronexo.pro
 - DOMAIN,www.fireads.online
 - DOMAIN,www.firstclick.pro
@@ -12025,9 +12054,11 @@ payload:
 - DOMAIN,www.fpa.ero-advertising.com
 - DOMAIN,www.frameedex-opt.pro
 - DOMAIN,www.framelasix-pro.com
+- DOMAIN,www.freneluxiris.pro
 - DOMAIN,www.fresdwindowa.pro
 - DOMAIN,www.frugacella.pro
 - DOMAIN,www.fuerovalia-es.pro
+- DOMAIN,www.funnel-hr.pro
 - DOMAIN,www.furgoneta.pro
 - DOMAIN,www.fxadviceformeandyou.com
 - DOMAIN,www.fynvax-ai.pro
@@ -12036,8 +12067,10 @@ payload:
 - DOMAIN,www.gata.ero-advertising.com
 - DOMAIN,www.gatoradvertisinginformationnetwork.com
 - DOMAIN,www.gcmadvertising.com
+- DOMAIN,www.gederalgovernment-ng.pro
 - DOMAIN,www.geldronai-system.pro
 - DOMAIN,www.gentleshadeox.pro
+- DOMAIN,www.getguide.pro
 - DOMAIN,www.getmyads24.com
 - DOMAIN,www.getriksleadsnow.com
 - DOMAIN,www.glassygrovefy.pro
@@ -12069,11 +12102,11 @@ payload:
 - DOMAIN,www.hata.ero-advertising.com
 - DOMAIN,www.hawukyirii.pro
 - DOMAIN,www.hayatinizideitirecekprogram.pro
-- DOMAIN,www.headshopcandles.com
 - DOMAIN,www.health-partner.net
 - DOMAIN,www.heladsbno.com
 - DOMAIN,www.helmvoradvisors.store
 - DOMAIN,www.hightrafficads.com
+- DOMAIN,www.hintyd.pro
 - DOMAIN,www.hit-counter-download.com
 - DOMAIN,www.hlnreport365.pro
 - DOMAIN,www.hodnotmarrecenze.pro
@@ -12107,11 +12140,11 @@ payload:
 - DOMAIN,www.ipinyou.com
 - DOMAIN,www.ipinyou.com.cn
 - DOMAIN,www.itawnybrokej.pro
-- DOMAIN,www.itsamatcha.pro
 - DOMAIN,www.itunesdownloadstore.com
 - DOMAIN,www.izerylatarnia.pro
 - DOMAIN,www.j00g8h.engage-riksleads.com
 - DOMAIN,www.jaduremio.pro
+- DOMAIN,www.janacapital-pro.pages.dev
 - DOMAIN,www.jasnaskala.pro
 - DOMAIN,www.jasnybrzeg.pro
 - DOMAIN,www.jeanbellparker.pro
@@ -12127,6 +12160,7 @@ payload:
 - DOMAIN,www.klendixio-app-pro.pages.dev
 - DOMAIN,www.kletlib.pro
 - DOMAIN,www.knacads.com
+- DOMAIN,www.kofinance.pro
 - DOMAIN,www.kratuxil-tech.pro
 - DOMAIN,www.kuvrothelx-app-pro.pages.dev
 - DOMAIN,www.kylvarix-pro.com
@@ -12140,10 +12174,12 @@ payload:
 - DOMAIN,www.larepubblicais.pro
 - DOMAIN,www.larepubblicery.pro
 - DOMAIN,www.larepubblicum.pro
+- DOMAIN,www.late-bread-b355.justinethad34686g-8ce.workers.dev
 - DOMAIN,www.lavandbitsammet.pro
 - DOMAIN,www.layers.ero-advertising.com
 - DOMAIN,www.leadspring.cyou
 - DOMAIN,www.leadvision.digital
+- DOMAIN,www.ledger-update.gewingroup.com
 - DOMAIN,www.lendarance.pro
 - DOMAIN,www.lesoirmagy.pro
 - DOMAIN,www.lesoirwarldyq.pro
@@ -12162,7 +12198,6 @@ payload:
 - DOMAIN,www.lueur-gainlink.pro
 - DOMAIN,www.luminaryvalorix-pro.pages.dev
 - DOMAIN,www.luzywuy.pro
-- DOMAIN,www.lvay56.prosocialadvisor.com
 - DOMAIN,www.m4cad1.dedglimited.com
 - DOMAIN,www.magento-analytics.com
 - DOMAIN,www.mainadv.com
@@ -12180,6 +12215,7 @@ payload:
 - DOMAIN,www.mememakers.mobi
 - DOMAIN,www.memorifundaisoft.pro
 - DOMAIN,www.meridwelladvisors.store
+- DOMAIN,www.meritexia.pro
 - DOMAIN,www.metalchem-flow-pro.base44.app
 - DOMAIN,www.miami.ero-advertising.com
 - DOMAIN,www.microsoft-update.name
@@ -12219,14 +12255,13 @@ payload:
 - DOMAIN,www.neptuneads.com
 - DOMAIN,www.nersirelieffund.pro
 - DOMAIN,www.newhold.pro
-- DOMAIN,www.newly3-ad78.cfd
-- DOMAIN,www.newly5-ad20.cfd
 - DOMAIN,www.newsafri-mob.site
 - DOMAIN,www.newsyoucanread24.com
 - DOMAIN,www.nexavordium.pro
 - DOMAIN,www.nextgenalgo.pro
 - DOMAIN,www.nfap.pro
 - DOMAIN,www.nigeriagovernment.pro
+- DOMAIN,www.nimblegainwardory.pro
 - DOMAIN,www.nivesh-paydex.pro
 - DOMAIN,www.nl1.ero-advertising.com
 - DOMAIN,www.nl2.ero-advertising.com
@@ -12242,9 +12277,9 @@ payload:
 - DOMAIN,www.novoprinos.pro
 - DOMAIN,www.nowyswiat.pro
 - DOMAIN,www.noyadsquea.store
+- DOMAIN,www.npfv.pro
 - DOMAIN,www.oata.ero-advertising.com
 - DOMAIN,www.ochnik.pro
-- DOMAIN,www.odhqa7.prosocialadvisor.com
 - DOMAIN,www.office-365-pl.gamer.gd
 - DOMAIN,www.olarkmedawi.pro
 - DOMAIN,www.olx.click-aukcja1832.lol
@@ -12286,6 +12321,7 @@ payload:
 - DOMAIN,www.pesipiunee.pro
 - DOMAIN,www.petpathika.pro
 - DOMAIN,www.pflexads.com
+- DOMAIN,www.pheira-voltreksc.pro
 - DOMAIN,www.phoenixads.co.in
 - DOMAIN,www.phonesecure.mobi
 - DOMAIN,www.photo-ads.co.uk
@@ -12301,12 +12337,13 @@ payload:
 - DOMAIN,www.pledgary.pro
 - DOMAIN,www.plumoridlenal.pro
 - DOMAIN,www.pluris-ai.pro
-- DOMAIN,www.pm8j0g.prosocialadvisor.com
+- DOMAIN,www.pnff.pro
 - DOMAIN,www.pobierzteraz.mobi
 - DOMAIN,www.poczta-polska.click-pay-poland.biz.id
 - DOMAIN,www.poczta-polska.click-pay-poland.web.id
 - DOMAIN,www.polanatrex.pro
 - DOMAIN,www.polavexpro-pl.pro
+- DOMAIN,www.polished-field-74f1.katrinewade555kpr3.workers.dev
 - DOMAIN,www.popacs.ero-advertising.com
 - DOMAIN,www.popads.ero-advertising.com
 - DOMAIN,www.popads.net
@@ -12328,21 +12365,23 @@ payload:
 - DOMAIN,www.pro.cn
 - DOMAIN,www.proadscdn.com
 - DOMAIN,www.profit-lancor.pro
+- DOMAIN,www.profitevo-fundlex.pro
 - DOMAIN,www.profitexaluxeris.pro
 - DOMAIN,www.properrayam.pro
 - DOMAIN,www.proprofitlab.pro
-- DOMAIN,www.prosocialadvisor.com
 - DOMAIN,www.qaita-tech.pro
 - DOMAIN,www.qchannel01.cn
 - DOMAIN,www.qijywei.pro
 - DOMAIN,www.qqads.com
 - DOMAIN,www.quadro-digitale.pro
+- DOMAIN,www.quanteliniv.pro
 - DOMAIN,www.quantexbelgica.pro
 - DOMAIN,www.quantexfinrevo.pro
 - DOMAIN,www.quantioxeo.pro
 - DOMAIN,www.quantumsystem.pro
 - DOMAIN,www.qwotzorro.pro
 - DOMAIN,www.qyxafiu.pro
+- DOMAIN,www.rahinlesime.pro
 - DOMAIN,www.rainewsark.pro
 - DOMAIN,www.rainewsoned.pro
 - DOMAIN,www.rainewsprod.pro
@@ -12360,12 +12399,15 @@ payload:
 - DOMAIN,www.rendivane.pro
 - DOMAIN,www.rendivanto.pro
 - DOMAIN,www.renteloradvisors.com
+- DOMAIN,www.returnavity-app.pro
 - DOMAIN,www.revolutaiadvisor.biz
 - DOMAIN,www.revoluttaxadvisory.com
 - DOMAIN,www.revstoiteio.pro
 - DOMAIN,www.ridge-capitaldale.pro
 - DOMAIN,www.roadsparad.store
+- DOMAIN,www.romanexgpt-click.pages.dev
 - DOMAIN,www.romantic-lab-care-pro.base44.app
+- DOMAIN,www.romezio.pro
 - DOMAIN,www.rotator.beginads.com
 - DOMAIN,www.rs.ero-advertising.com
 - DOMAIN,www.rs2.ero-advertising.com
@@ -12387,6 +12429,8 @@ payload:
 - DOMAIN,www.s7.adaces.ero-advertising.com
 - DOMAIN,www.sadsfouga.store
 - DOMAIN,www.safeonwebsolution-click.pages.dev
+- DOMAIN,www.sanniolanterna.pro
+- DOMAIN,www.sanniovedetta.pro
 - DOMAIN,www.sclipireportalis-pro.com
 - DOMAIN,www.searchadv.com
 - DOMAIN,www.secure-verify-update.ddns.info
@@ -12427,6 +12471,7 @@ payload:
 - DOMAIN,www.speeuclicks.ero-advertising.com
 - DOMAIN,www.sponsorads.de
 - DOMAIN,www.sportplus.pro
+- DOMAIN,www.spotify.easybark-update.online
 - DOMAIN,www.ssvt-nyheter.pro
 - DOMAIN,www.stakemonry-uk.pro
 - DOMAIN,www.stakemonry.pro
@@ -12485,6 +12530,7 @@ payload:
 - DOMAIN,www.tiumbs.ero-advertising.com
 - DOMAIN,www.tmerisimdijital.pro
 - DOMAIN,www.tokentact-2.pro
+- DOMAIN,www.tokumitoushikamu-click.pages.dev
 - DOMAIN,www.topads.ero-advertising.com
 - DOMAIN,www.torenvermogelaat-be.pro
 - DOMAIN,www.toroadvertisingmedia.com
@@ -12517,6 +12563,7 @@ payload:
 - DOMAIN,www.umbercompisy.pro
 - DOMAIN,www.umbs.ero-advertising.com
 - DOMAIN,www.umeng.com
+- DOMAIN,www.unionai.pro
 - DOMAIN,www.unitornaai.pro
 - DOMAIN,www.universal-traffic.com
 - DOMAIN,www.update-gove-pl.com
@@ -12542,9 +12589,11 @@ payload:
 - DOMAIN,www.varitelos-fin.pro
 - DOMAIN,www.vellonaje.pro
 - DOMAIN,www.velmorino-it.pro
+- DOMAIN,www.velmorino.pro
 - DOMAIN,www.velotrade.pro
 - DOMAIN,www.veltrix-app.pro
 - DOMAIN,www.vestmarel.pro
+- DOMAIN,www.videoleadsmachine.com
 - DOMAIN,www.vignemalemirador.pro
 - DOMAIN,www.vinted.click-aukcja1832.lol
 - DOMAIN,www.vinted.click-aukcja9287.lol
@@ -12593,25 +12642,23 @@ payload:
 - DOMAIN,www.xamurif.pro
 - DOMAIN,www.xenvarioquant.pro
 - DOMAIN,www.xn--adspace-kvg.ero-advertising.com
-- DOMAIN,www.xq1bb8.prosocialadvisor.com
 - DOMAIN,www.yatirimprogrami-click.pages.dev
 - DOMAIN,www.yativorastium.pro
 - DOMAIN,www.yellow-salad-3524.bojerad150idm2.workers.dev
 - DOMAIN,www.yjpzlj.aiadvocatellc.com
+- DOMAIN,www.yleforge.pro
 - DOMAIN,www.yn6g1s.aiadvocatellc.com
 - DOMAIN,www.yoads.net
 - DOMAIN,www.youripad4free.com
 - DOMAIN,www.ypmadserver.com
+- DOMAIN,www.yucemizandanim.pro
 - DOMAIN,www.yundabao.com
 - DOMAIN,www.yvmads.com
-- DOMAIN,www.za45c9.angeltoursandadventure.com
 - DOMAIN,www.zawadzkinikodem.pro
 - DOMAIN,www.zelantezza.pro
 - DOMAIN,www.zenithinverix-pro.pages.dev
 - DOMAIN,www.zentrix-app.pro
 - DOMAIN,www.zhadstufa.shop
-- DOMAIN,www.zisdkb.naim-sounds.com
-- DOMAIN,www.zisdkb.stapleclassics.com
 - DOMAIN,www.zondagpt-click.pages.dev
 - DOMAIN,www.zoposai.pro
 - DOMAIN,www.zuhatyylyfy.pro
@@ -12721,7 +12768,6 @@ payload:
 - DOMAIN,xn--pan-eixe.xn--baidu-jm6h.com
 - DOMAIN,xo88.pro
 - DOMAIN,xoada0pzosa.appspot.com
-- DOMAIN,xq1bb8.prosocialadvisor.com
 - DOMAIN,xratt15.sky1818.net
 - DOMAIN,xsapp.cdn.bcebos.com
 - DOMAIN,xunlei.adx.admaster.com.cn
@@ -12764,6 +12810,7 @@ payload:
 - DOMAIN,yktd.m.cn.miaozhen.com
 - DOMAIN,ykugc.cp31.ott.cibntv.net.302.myalicdn.com
 - DOMAIN,ylads.yaolan.com
+- DOMAIN,yleforge.pro
 - DOMAIN,ylx-aff.advertica-cdn.com
 - DOMAIN,ym.adnxs.com
 - DOMAIN,ym.wejianzhan.com
@@ -12782,6 +12829,7 @@ payload:
 - DOMAIN,yt-adv.bn.netease.com
 - DOMAIN,yt.mmstat.com
 - DOMAIN,yt1.mmstat.com
+- DOMAIN,yucemizandanim.pro
 - DOMAIN,yumao.puata.info
 - DOMAIN,yx.wucheshu.top
 - DOMAIN,yzzp6uymvil4.l.adsco.re
@@ -12807,7 +12855,6 @@ payload:
 - DOMAIN,z8.cnzz.com
 - DOMAIN,z8lhtkgsjatk.n.adsco.re
 - DOMAIN,z9.cnzz.com
-- DOMAIN,za45c9.angeltoursandadventure.com
 - DOMAIN,zads.me.zing.vn
 - DOMAIN,zads.zedo.com
 - DOMAIN,zalo-ads-240-td.zadn.vn
@@ -12834,8 +12881,6 @@ payload:
 - DOMAIN,zhushou.2345.com
 - DOMAIN,zion-telemetry.api.cnn.io
 - DOMAIN,zion.api.cnn.io
-- DOMAIN,zisdkb.naim-sounds.com
-- DOMAIN,zisdkb.stapleclassics.com
 - DOMAIN,zlsdk.1rtb.net
 - DOMAIN,zondagpt-click.pages.dev
 - DOMAIN,zoposai.pro

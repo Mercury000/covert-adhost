@@ -1,6 +1,6 @@
 #Mercury
 #10007
-#更新时间: 2026-12-26 12:59:35
+#更新时间: 2026-12-27 02:40:21
 payload:
 - DOMAIN,0.jump.shinyalto.pro
 - DOMAIN,0.r.msn.com
@@ -108,9 +108,7 @@ payload:
 - DOMAIN,30avapro.pro
 - DOMAIN,30gtest.bj2cu.u3.ucweb.com
 - DOMAIN,31gtest.bj2cu.u3.ucweb.com
-- DOMAIN,360-g.cn
 - DOMAIN,360.anatic.net
-- DOMAIN,360.cn
 - DOMAIN,360.munion.mediav.com
 - DOMAIN,360ads.com
 - DOMAIN,360dianjing.agrantsem.com
@@ -214,7 +212,6 @@ payload:
 - DOMAIN,8le8le.com
 - DOMAIN,8live.mobi
 - DOMAIN,9.jump.shinyalto.pro
-- DOMAIN,91.isafe.pro
 - DOMAIN,9308935.com
 - DOMAIN,9aad7115.amy.gs
 - DOMAIN,9ata.ero-advertising.com
@@ -244,7 +241,6 @@ payload:
 - DOMAIN,a.bf-ad.net
 - DOMAIN,a.cnzz.com
 - DOMAIN,a.cookpad-ads.com
-- DOMAIN,a.exosrv.com
 - DOMAIN,a.global.msads.net
 - DOMAIN,a.lubiao.com
 - DOMAIN,a.mobile.toboads.com
@@ -292,14 +288,12 @@ payload:
 - DOMAIN,aboutads.quantcast.com
 - DOMAIN,abroad-ad.kingsoft-office-service.com
 - DOMAIN,abroadsuicidaleliminated.com
-- DOMAIN,abrts.pro
 - DOMAIN,abtest-ch.snssdk.com
 - DOMAIN,ac.mmstat.com
 - DOMAIN,ac1.cloud.net.cn
 - DOMAIN,ac1.dcloud.net.cn
 - DOMAIN,ac2.dcloud.net.cn
 - DOMAIN,ac3.msn.com
-- DOMAIN,acadiannaturecruises.mobi
 - DOMAIN,acads.net
 - DOMAIN,acceptable.a-ads.com
 - DOMAIN,accidentadvicehelpline.co.uk
@@ -314,15 +308,11 @@ payload:
 - DOMAIN,acookie.alimama.com
 - DOMAIN,acspaces.ero-advertising.com
 - DOMAIN,act.commercial.shouji.360.cn
-- DOMAIN,activate-sea.adobe.com
-- DOMAIN,activate-sjc0.adobe.com
-- DOMAIN,activate.adobe.com
 - DOMAIN,actsdk.idreamsky.com
 - DOMAIN,acuityads.com
 - DOMAIN,acunai-tr.pro
 - DOMAIN,acutopatrimanza.pro
 - DOMAIN,ad-411.com
-- DOMAIN,ad-a.juicyad.com
 - DOMAIN,ad-ace.doubleclick.net
 - DOMAIN,ad-admin.vnay.vn
 - DOMAIN,ad-alp.net
@@ -367,7 +357,6 @@ payload:
 - DOMAIN,ad-feed.com
 - DOMAIN,ad-feeds.com
 - DOMAIN,ad-flow.com
-- DOMAIN,ad-formats.advertising.aol.com
 - DOMAIN,ad-g.doubleclick.net
 - DOMAIN,ad-gbn.com
 - DOMAIN,ad-generator.net
@@ -472,34 +461,27 @@ payload:
 - DOMAIN,ad.adhouyi.cn
 - DOMAIN,ad.adition.de
 - DOMAIN,ad.adition.net
-- DOMAIN,ad.adk2x.com
 - DOMAIN,ad.admitad.com
 - DOMAIN,ad.adnet.de
 - DOMAIN,ad.adnetwork.com.br
 - DOMAIN,ad.adnetwork.net
 - DOMAIN,ad.adnow.com
-- DOMAIN,ad.adnxs.com
 - DOMAIN,ad.adorika.com
 - DOMAIN,ad.adpon.jp
 - DOMAIN,ad.adresult.jp
 - DOMAIN,ad.adriver.ru
 - DOMAIN,ad.adsmart.net
-- DOMAIN,ad.adsniper.ru
-- DOMAIN,ad.adsrvmedia.adk2x.com
 - DOMAIN,ad.adsrvr.cn
 - DOMAIN,ad.adsrvr.cn.com
 - DOMAIN,ad.adsrvr.com
 - DOMAIN,ad.adsrvr.org
-- DOMAIN,ad.adstract.adk2x.com
 - DOMAIN,ad.adtegrity.net
 - DOMAIN,ad.adtoma.com
-- DOMAIN,ad.adultfriendfinder.com
 - DOMAIN,ad.aduserver.com
 - DOMAIN,ad.adverticum.net
 - DOMAIN,ad.advertstream.com
 - DOMAIN,ad.advst.cp33.ott.cibntv.net
 - DOMAIN,ad.adwo.com
-- DOMAIN,ad.adx.adnxs.com
 - DOMAIN,ad.adxcore.com
 - DOMAIN,ad.ae.doubleclick.net
 - DOMAIN,ad.afy11.net
@@ -540,7 +522,6 @@ payload:
 - DOMAIN,ad.beritasatumedia.com
 - DOMAIN,ad.beta.madserving.com
 - DOMAIN,ad.bg.doubleclick.net
-- DOMAIN,ad.birdmedia.com
 - DOMAIN,ad.bitmedia.io
 - DOMAIN,ad.bizo.com
 - DOMAIN,ad.bloggerads.net
@@ -565,7 +546,6 @@ payload:
 - DOMAIN,ad.cl.doubleclick.net
 - DOMAIN,ad.clickotmedia.com
 - DOMAIN,ad.cn.doubleclick.net
-- DOMAIN,ad.contentabc.com
 - DOMAIN,ad.cooks.com
 - DOMAIN,ad.cosp.jp
 - DOMAIN,ad.cq-andc.jp
@@ -609,7 +589,6 @@ payload:
 - DOMAIN,ad.eplayer.is
 - DOMAIN,ad.epochtimes.com
 - DOMAIN,ad.eporner.com
-- DOMAIN,ad.ero-advertising.com
 - DOMAIN,ad.es.doubleclick.net
 - DOMAIN,ad.ettoday.net
 - DOMAIN,ad.eurosport.com
@@ -951,7 +930,6 @@ payload:
 - DOMAIN,ad1.banners.ero-advertising.com
 - DOMAIN,ad1.bigmir.net
 - DOMAIN,ad1.checkm8.com
-- DOMAIN,ad1.contentabc.com
 - DOMAIN,ad1.doublepimp.com
 - DOMAIN,ad1.emediate.dk
 - DOMAIN,ad1.emule-project.org
@@ -1002,7 +980,6 @@ payload:
 - DOMAIN,ad17.checkm8.com
 - DOMAIN,ad17.focalink.com
 - DOMAIN,ad17digital.checkm8.com
-- DOMAIN,ad18.biz
 - DOMAIN,ad18.checkm8.com
 - DOMAIN,ad18.focalink.com
 - DOMAIN,ad18digital.checkm8.com
@@ -1023,7 +1000,6 @@ payload:
 - DOMAIN,ad2.candy-network.com
 - DOMAIN,ad2.cdns.turn.com
 - DOMAIN,ad2.checkm8.com
-- DOMAIN,ad2.contentabc.com
 - DOMAIN,ad2.cooks.com
 - DOMAIN,ad2.doubleclick.net
 - DOMAIN,ad2.doublepimp.com
@@ -1081,7 +1057,6 @@ payload:
 - DOMAIN,ad3.bannerbank.ru
 - DOMAIN,ad3.banners.ero-advertising.com
 - DOMAIN,ad3.checkm8.com
-- DOMAIN,ad3.contentabc.com
 - DOMAIN,ad3.depositfiles.com
 - DOMAIN,ad3.eu
 - DOMAIN,ad3.fpa.ero-advertising.com
@@ -1122,7 +1097,6 @@ payload:
 - DOMAIN,ad4.bigmir.net
 - DOMAIN,ad4.candy-network.com
 - DOMAIN,ad4.checkm8.com
-- DOMAIN,ad4.contentabc.com
 - DOMAIN,ad4.gueb.com
 - DOMAIN,ad4.i2i.jp
 - DOMAIN,ad4.layerads.ero-advertising.com
@@ -1163,7 +1137,6 @@ payload:
 - DOMAIN,ad5.banners.ero-advertising.com
 - DOMAIN,ad5.bigmir.net
 - DOMAIN,ad5.checkm8.com
-- DOMAIN,ad5.contentabc.com
 - DOMAIN,ad5.fpa.ero-advertising.com
 - DOMAIN,ad5.lbn.ru
 - DOMAIN,ad5.speedbit.com
@@ -1174,7 +1147,6 @@ payload:
 - DOMAIN,ad6.banners.ero-advertising.com
 - DOMAIN,ad6.bigmir.net
 - DOMAIN,ad6.checkm8.com
-- DOMAIN,ad6.contentabc.com
 - DOMAIN,ad6.horvitznewspapers.net
 - DOMAIN,ad6.speedbit.com
 - DOMAIN,ad6digital.checkm8.com
@@ -1185,7 +1157,6 @@ payload:
 - DOMAIN,ad7.bigmir.net
 - DOMAIN,ad7.biz
 - DOMAIN,ad7.checkm8.com
-- DOMAIN,ad7.contentabc.com
 - DOMAIN,ad7.gueb.com
 - DOMAIN,ad7.leadboltads.net
 - DOMAIN,ad7.literotica.com
@@ -1197,12 +1168,10 @@ payload:
 - DOMAIN,ad8.bannerbank.ru
 - DOMAIN,ad8.banners.ero-advertising.com
 - DOMAIN,ad8.checkm8.com
-- DOMAIN,ad8.contentabc.com
 - DOMAIN,ad8.speedbit.com
 - DOMAIN,ad8digital.checkm8.com
 - DOMAIN,ad9.bannerbank.ru
 - DOMAIN,ad9.checkm8.com
-- DOMAIN,ad9.contentabc.com
 - DOMAIN,ad9.speedbit.com
 - DOMAIN,ad9digital.checkm8.com
 - DOMAIN,ada.baidu.com
@@ -1374,7 +1343,6 @@ payload:
 - DOMAIN,adnxs-simple.com
 - DOMAIN,adnxs.revsci.net
 - DOMAIN,ado.pro-market.net
-- DOMAIN,adobe-dns.adobe.com
 - DOMAIN,adobe-flashplayer.com
 - DOMAIN,adobe-sync.dotomi.com
 - DOMAIN,adobe.112.2o7.net
@@ -1521,16 +1489,13 @@ payload:
 - DOMAIN,ads.adinall.com
 - DOMAIN,ads.adiply.com
 - DOMAIN,ads.adk2.com
-- DOMAIN,ads.adk2x.com
 - DOMAIN,ads.admarvel.com
 - DOMAIN,ads.admatrix.vn
 - DOMAIN,ads.admaximize.com
 - DOMAIN,ads.administrator.de
 - DOMAIN,ads.adnet.am
-- DOMAIN,ads.adnxs.com
 - DOMAIN,ads.adone.com
 - DOMAIN,ads.adred.de
-- DOMAIN,ads.adriver.ru
 - DOMAIN,ads.adroar.com
 - DOMAIN,ads.adroi.com.cn
 - DOMAIN,ads.ads.netlog.com
@@ -1538,14 +1503,11 @@ payload:
 - DOMAIN,ads.adsbookie.com
 - DOMAIN,ads.adshareware.net
 - DOMAIN,ads.adsinimages.com
-- DOMAIN,ads.adsniper.ru
-- DOMAIN,ads.adsnxs.com
 - DOMAIN,ads.adsonar.com
 - DOMAIN,ads.adsready.com
 - DOMAIN,ads.adsrvmedia.com
 - DOMAIN,ads.adsrvmedia.net
 - DOMAIN,ads.adstream.com.ro
-- DOMAIN,ads.adsymptotic.com
 - DOMAIN,ads.adtegrity.net
 - DOMAIN,ads.adtheorent.com
 - DOMAIN,ads.adthrive.com
@@ -1559,7 +1521,6 @@ payload:
 - DOMAIN,ads.advertisespace.com
 - DOMAIN,ads.adviad.com
 - DOMAIN,ads.adworldnetwork.com
-- DOMAIN,ads.adxadserv.com
 - DOMAIN,ads.adxpansion.com
 - DOMAIN,ads.adxpose.com
 - DOMAIN,ads.aerserv.com
@@ -1621,7 +1582,6 @@ payload:
 - DOMAIN,ads.avazu.net
 - DOMAIN,ads.avct.cloud
 - DOMAIN,ads.avocarrot.com
-- DOMAIN,ads.avocet.io
 - DOMAIN,ads.aws.fwmrm.net
 - DOMAIN,ads.aws.viber.com
 - DOMAIN,ads.ayads.co
@@ -1660,7 +1620,6 @@ payload:
 - DOMAIN,ads.biggerboat.com
 - DOMAIN,ads.bigrebelads.com
 - DOMAIN,ads.bing.com
-- DOMAIN,ads.birdmedia.com
 - DOMAIN,ads.biscom.net
 - DOMAIN,ads.bittorrent.com
 - DOMAIN,ads.bizhut.com
@@ -1696,7 +1655,6 @@ payload:
 - DOMAIN,ads.bridgetrack.com
 - DOMAIN,ads.bridgetrack.com.edgesuite.net
 - DOMAIN,ads.bsplayer.com
-- DOMAIN,ads.bstlnk.com
 - DOMAIN,ads.bulldogcpi.com
 - DOMAIN,ads.burgasinfo.com
 - DOMAIN,ads.buscape.com.br
@@ -1749,7 +1707,6 @@ payload:
 - DOMAIN,ads.cinemaden.com
 - DOMAIN,ads.cineville.nl
 - DOMAIN,ads.citymagazine.si
-- DOMAIN,ads.ck101.com
 - DOMAIN,ads.clasificadox.com
 - DOMAIN,ads.cleveland.com
 - DOMAIN,ads.clickability.com
@@ -2232,7 +2189,6 @@ payload:
 - DOMAIN,ads.online.ie
 - DOMAIN,ads.onvertise.com
 - DOMAIN,ads.opensubtitles.org
-- DOMAIN,ads.openx.net
 - DOMAIN,ads.oppomobile.com
 - DOMAIN,ads.optusnet.com.au
 - DOMAIN,ads.oregonlive.com
@@ -2394,7 +2350,6 @@ payload:
 - DOMAIN,ads.simtel.net
 - DOMAIN,ads.sina.com
 - DOMAIN,ads.singlescash.com
-- DOMAIN,ads.sitemaji.com
 - DOMAIN,ads.sjon.info
 - DOMAIN,ads.skinected.com
 - DOMAIN,ads.skupe.net
@@ -2418,7 +2373,6 @@ payload:
 - DOMAIN,ads.sonobi.com
 - DOMAIN,ads.soweb.gr
 - DOMAIN,ads.space.com
-- DOMAIN,ads.spacenine.biz
 - DOMAIN,ads.speakol.com
 - DOMAIN,ads.specificclick.com
 - DOMAIN,ads.specificmedia.com
@@ -2686,7 +2640,6 @@ payload:
 - DOMAIN,ads1.advance.net
 - DOMAIN,ads1.ami-admin.com
 - DOMAIN,ads1.careerbuilder.vn
-- DOMAIN,ads1.contentabc.com
 - DOMAIN,ads1.destructoid.com
 - DOMAIN,ads1.ero-advertising.com
 - DOMAIN,ads1.erotism.com
@@ -2935,7 +2888,6 @@ payload:
 - DOMAIN,ads3.advance.net
 - DOMAIN,ads3.adviad.com
 - DOMAIN,ads3.blastro.com
-- DOMAIN,ads3.contentabc.com
 - DOMAIN,ads3.eqads.com
 - DOMAIN,ads3.fingersoft.net
 - DOMAIN,ads3.freebannertrade.com
@@ -2975,7 +2927,6 @@ payload:
 - DOMAIN,ads4.advance.net
 - DOMAIN,ads4.adviad.com
 - DOMAIN,ads4.console.adtarget.com.tr
-- DOMAIN,ads4.contentabc.com
 - DOMAIN,ads4.gamecity.net
 - DOMAIN,ads4.realcities.com
 - DOMAIN,ads4.speedbit.com
@@ -3000,7 +2951,6 @@ payload:
 - DOMAIN,ads5-normal.zijieapi.com
 - DOMAIN,ads5.advance.net
 - DOMAIN,ads5.console.adtarget.com.tr
-- DOMAIN,ads5.contentabc.com
 - DOMAIN,ads5.fxdepo.com
 - DOMAIN,ads5.speedbit.com
 - DOMAIN,ads5.thangto.one
@@ -3018,7 +2968,6 @@ payload:
 - DOMAIN,ads6-normal-lq.zijieapi.com
 - DOMAIN,ads6-normal.zijieapi.com
 - DOMAIN,ads6.advance.net
-- DOMAIN,ads6.contentabc.com
 - DOMAIN,ads6.gamecity.net
 - DOMAIN,ads6.speedbit.com
 - DOMAIN,ads7-normal-hl.zijieapi.com
@@ -3027,7 +2976,6 @@ payload:
 - DOMAIN,ads7-normal.zijieapi.com
 - DOMAIN,ads7.advance.net
 - DOMAIN,ads7.console.adtarget.com.tr
-- DOMAIN,ads7.contentabc.com
 - DOMAIN,ads7.gamecity.net
 - DOMAIN,ads7.speedbit.com
 - DOMAIN,ads8-normal-hl.zijieapi.com
@@ -3036,7 +2984,6 @@ payload:
 - DOMAIN,ads8-normal.zijieapi.com
 - DOMAIN,ads8.com
 - DOMAIN,ads8.console.adtarget.com.tr
-- DOMAIN,ads8.contentabc.com
 - DOMAIN,ads8.fpt.vn
 - DOMAIN,ads8.speedbit.com
 - DOMAIN,ads80.com
@@ -3044,7 +2991,6 @@ payload:
 - DOMAIN,ads9-normal-lf.zijieapi.com
 - DOMAIN,ads9-normal-lq.zijieapi.com
 - DOMAIN,ads9-normal.zijieapi.com
-- DOMAIN,ads9.contentabc.com
 - DOMAIN,ads9.speedbit.com
 - DOMAIN,adsaccount.appcpi.net
 - DOMAIN,adsadmin.corusradionetwork.com
@@ -3433,11 +3379,9 @@ payload:
 - DOMAIN,adservone.com
 - DOMAIN,adservrs.com
 - DOMAIN,adservrs.com.edgekey.net
-- DOMAIN,adsexpert.net
 - DOMAIN,adsfac.eu
 - DOMAIN,adsfac.net
 - DOMAIN,adsfac.us
-- DOMAIN,adsfactor.net
 - DOMAIN,adsfeed3.brabys.co.za
 - DOMAIN,adsfile.bssdlbig.kugou.com
 - DOMAIN,adsfile.qq.com
@@ -3694,7 +3638,6 @@ payload:
 - DOMAIN,adv.dontcrack.com
 - DOMAIN,adv.drtuber.com
 - DOMAIN,adv.elaana.com
-- DOMAIN,adv.ettoday.net
 - DOMAIN,adv.fjtv.net
 - DOMAIN,adv.freeonline.it
 - DOMAIN,adv.freepornvs.com
@@ -3749,7 +3692,6 @@ payload:
 - DOMAIN,adver.qq.com
 - DOMAIN,adverpub.com
 - DOMAIN,adversal.com
-- DOMAIN,adverster.com
 - DOMAIN,advert-admin.vnay.vn
 - DOMAIN,advert-prod.hyrz.qq.com
 - DOMAIN,advert-time.com
@@ -3931,10 +3873,8 @@ payload:
 - DOMAIN,adx-winners-us-east-1-rtb.adroll.com
 - DOMAIN,adx-winners-us-west-2-rtb.adroll.com
 - DOMAIN,adx.adform.net
-- DOMAIN,adx.adk2x.com
 - DOMAIN,adx.admaster.com.cn
 - DOMAIN,adx.admicro.vn
-- DOMAIN,adx.adnxs.com
 - DOMAIN,adx.ads.heytapmobi.com
 - DOMAIN,adx.ads.oppomobile.com
 - DOMAIN,adx.adtaipo.com
@@ -3946,7 +3886,6 @@ payload:
 - DOMAIN,adx.apiok.net
 - DOMAIN,adx.appsdk.com.cn
 - DOMAIN,adx.baolongan.vn
-- DOMAIN,adx.birdmedia.com
 - DOMAIN,adx.chinmedia.vn
 - DOMAIN,adx.chip.de
 - DOMAIN,adx.dable.io
@@ -4029,7 +3968,6 @@ payload:
 - DOMAIN,agentchannel.api.duapp.com
 - DOMAIN,agn.aty.cp45.ott.cibntv.net
 - DOMAIN,agonisurasystem.pro
-- DOMAIN,ahacsweuthuh.l.adsco.re
 - DOMAIN,ahn.jiankang123.net
 - DOMAIN,ahoppycirnuc.pro
 - DOMAIN,ai-gpt-traderapp.pro
@@ -4342,7 +4280,6 @@ payload:
 - DOMAIN,analytics.shareaholic.com
 - DOMAIN,analytics.shein.co.uk
 - DOMAIN,analytics.shein.com
-- DOMAIN,analytics.shorte.st
 - DOMAIN,analytics.simplyhealth.co.uk
 - DOMAIN,analytics.sitewit.com
 - DOMAIN,analytics.sixt.cn
@@ -4460,12 +4397,10 @@ payload:
 - DOMAIN,animeadsflow.pics
 - DOMAIN,anners.ero-advertising.com
 - DOMAIN,anon.doubleclick.speedera.net
-- DOMAIN,anquan.baidu.com
 - DOMAIN,antenna-apse.ayads.co
 - DOMAIN,antenna-us.ayads.co
 - DOMAIN,antenna.ayads.co
 - DOMAIN,antispyware.onlinedownloads.org
-- DOMAIN,antivirus.baidu.com
 - DOMAIN,antyweb.push-ad.com
 - DOMAIN,anvestosoftware.pro
 - DOMAIN,anycast.adnxs.com
@@ -4577,7 +4512,6 @@ payload:
 - DOMAIN,api-home.coocaa.ottcn.com
 - DOMAIN,api-home.skysrt.com
 - DOMAIN,api-htp.beizi.biz
-- DOMAIN,api-iam.intercom.io
 - DOMAIN,api-internal-dev.oncustomer.asia
 - DOMAIN,api-internal.oncustomer.asia
 - DOMAIN,api-js.mixpanel.com
@@ -4610,7 +4544,6 @@ payload:
 - DOMAIN,api-visitor-analytics.intercom.com
 - DOMAIN,api.0530hz.cn
 - DOMAIN,api.112.2o7.net
-- DOMAIN,api.11h5.com
 - DOMAIN,api.123bhh.com
 - DOMAIN,api.247-inc.net
 - DOMAIN,api.33beta.com
@@ -4656,30 +4589,22 @@ payload:
 - DOMAIN,api.adfly.vn
 - DOMAIN,api.adfurikun.jp
 - DOMAIN,api.adgrowth.jp
-- DOMAIN,api.adk2x.com
 - DOMAIN,api.adlure.net
 - DOMAIN,api.adnet.mob.com
-- DOMAIN,api.adnxs.com
 - DOMAIN,api.adnz.co
 - DOMAIN,api.adrenalads.com
-- DOMAIN,api.adriver.ru
 - DOMAIN,api.adrtx.net
 - DOMAIN,api.ads.tvb.com
 - DOMAIN,api.ads.yahoo.com
 - DOMAIN,api.ads66.com
 - DOMAIN,api.adserver.jvmai.com
 - DOMAIN,api.adsnative.com
-- DOMAIN,api.adsniper.ru
-- DOMAIN,api.adsrvmedia.adk2x.com
-- DOMAIN,api.adstract.adk2x.com
 - DOMAIN,api.adsymptotic.com
 - DOMAIN,api.adthor.com
 - DOMAIN,api.adtima.vn
 - DOMAIN,api.adtimaserver.vn
 - DOMAIN,api.adtrade.com
-- DOMAIN,api.adultfriendfinder.com
 - DOMAIN,api.adviad.com
-- DOMAIN,api.adx.adnxs.com
 - DOMAIN,api.adxpand.com
 - DOMAIN,api.ae888.com
 - DOMAIN,api.ae88827.com
@@ -4694,11 +4619,9 @@ payload:
 - DOMAIN,api.altamob.com
 - DOMAIN,api.amplitude.com
 - DOMAIN,api.analytics.omgpop.com
-- DOMAIN,api.anastasiadate.com
 - DOMAIN,api.android.dianru.com
 - DOMAIN,api.anti.wauee.com
 - DOMAIN,api.anythinktech.com
-- DOMAIN,api.api68.com
 - DOMAIN,api.app.skysrt.com
 - DOMAIN,api.applink.mob.com
 - DOMAIN,api.appmetrica.yandex.ru
@@ -4711,12 +4634,10 @@ payload:
 - DOMAIN,api.apsalar.com
 - DOMAIN,api.areametrics.com
 - DOMAIN,api.arity.com
-- DOMAIN,api.atas.io
 - DOMAIN,api.atdmt.com
 - DOMAIN,api.ateam-ad.jp
 - DOMAIN,api.attentivemobile.com
 - DOMAIN,api.autoads.asia
-- DOMAIN,api.avocet.io
 - DOMAIN,api.axiatraders.com
 - DOMAIN,api.b2c.com
 - DOMAIN,api.bachhoa88.com
@@ -4727,7 +4648,6 @@ payload:
 - DOMAIN,api.bee7.com
 - DOMAIN,api.behavioralengine.com
 - DOMAIN,api.bigmobileads.com
-- DOMAIN,api.birdmedia.com
 - DOMAIN,api.bitmango.com
 - DOMAIN,api.bizographics.com
 - DOMAIN,api.bluecore.com
@@ -4738,7 +4658,6 @@ payload:
 - DOMAIN,api.bridgeoos.com
 - DOMAIN,api.britepool.com
 - DOMAIN,api.brs.intl.miui.com
-- DOMAIN,api.bshare.cn
 - DOMAIN,api.btloader.com
 - DOMAIN,api.bttrack.com
 - DOMAIN,api.bugfender.com
@@ -4769,7 +4688,6 @@ payload:
 - DOMAIN,api.dabet.club
 - DOMAIN,api.dable.io
 - DOMAIN,api.datatrics.com
-- DOMAIN,api.dating.com
 - DOMAIN,api.decibelinsight.net
 - DOMAIN,api.demandbase.com
 - DOMAIN,api.developer.xiaomi.com
@@ -4789,7 +4707,6 @@ payload:
 - DOMAIN,api.ero-advertising.com
 - DOMAIN,api.eu.amplitude.com
 - DOMAIN,api.exc.mob.com
-- DOMAIN,api.exoclick.com
 - DOMAIN,api.ezca.asia
 - DOMAIN,api.f8bet5.com
 - DOMAIN,api.fc.mob.com
@@ -4842,7 +4759,6 @@ payload:
 - DOMAIN,api.jeeng.com
 - DOMAIN,api.jialiangad.com
 - DOMAIN,api.jsfc8.cn
-- DOMAIN,api.juicyads.com
 - DOMAIN,api.kaffnet.com
 - DOMAIN,api.kameleoon.com
 - DOMAIN,api.keen.io
@@ -4872,7 +4788,6 @@ payload:
 - DOMAIN,api.maropost.com
 - DOMAIN,api.max79.win
 - DOMAIN,api.mb-click.jp
-- DOMAIN,api.mcwbiz.com
 - DOMAIN,api.megacool.co
 - DOMAIN,api.metrics.heroku.com
 - DOMAIN,api.mgid.com
@@ -4938,8 +4853,6 @@ payload:
 - DOMAIN,api.platform.letv.com
 - DOMAIN,api.player.xcal.tv
 - DOMAIN,api.poll.aiseet.atianqi.com
-- DOMAIN,api.popads.net
-- DOMAIN,api.popcash.net
 - DOMAIN,api.popin.cc
 - DOMAIN,api.postscript.io
 - DOMAIN,api.ppoi.org
@@ -4947,7 +4860,6 @@ payload:
 - DOMAIN,api.proba.ai
 - DOMAIN,api.prooffactor.com
 - DOMAIN,api.proofpositivemedia.com
-- DOMAIN,api.pubmatic.com
 - DOMAIN,api.pubnative.net
 - DOMAIN,api.purpleads.io
 - DOMAIN,api.pushdi.com
@@ -4990,7 +4902,6 @@ payload:
 - DOMAIN,api.shbet3.com
 - DOMAIN,api.shbetvv.com
 - DOMAIN,api.shoppingminds.net
-- DOMAIN,api.shuaji.360.cn
 - DOMAIN,api.shuzilm.cn
 - DOMAIN,api.simpleanalytics.io
 - DOMAIN,api.sky88.club
@@ -5037,7 +4948,6 @@ payload:
 - DOMAIN,api.trackuity.com
 - DOMAIN,api.treasuredata.com
 - DOMAIN,api.triver.jp
-- DOMAIN,api.trwl1.com
 - DOMAIN,api.ts.feedback.71.am
 - DOMAIN,api.ts.feedback.qy.net
 - DOMAIN,api.tuisong.baidu.com
@@ -5093,7 +5003,6 @@ payload:
 - DOMAIN,api.yieldlove-ad-serving.net
 - DOMAIN,api.youngle.tech
 - DOMAIN,api.youxiaoad.com
-- DOMAIN,api.youzu.com
 - DOMAIN,api.yuedu.iqiyi.com
 - DOMAIN,api.zanox.com
 - DOMAIN,api.zcoup.com
@@ -5153,7 +5062,6 @@ payload:
 - DOMAIN,apps.ad-x.co.uk
 - DOMAIN,apps.bytesfield.com
 - DOMAIN,apps.haraads.com
-- DOMAIN,appshake.adspirit.de
 - DOMAIN,appvast.adsafeprotected.com
 - DOMAIN,appwall.api.airpush.com
 - DOMAIN,apx.moatads.com
@@ -5334,7 +5242,6 @@ payload:
 - DOMAIN,badjs.qq.com
 - DOMAIN,badjs.weixinbridge.com
 - DOMAIN,badsender.fr
-- DOMAIN,badspads.com
 - DOMAIN,bafilerinix-pro.com
 - DOMAIN,baichuan-sdk.alicdn.com
 - DOMAIN,baichuan.baidu.com
@@ -5381,7 +5288,6 @@ payload:
 - DOMAIN,banner.0catch.com
 - DOMAIN,banner.50megs.com
 - DOMAIN,banner.5giay.vn
-- DOMAIN,banner.adriver.ru
 - DOMAIN,banner.adserverpub.com
 - DOMAIN,banner.agoda.com
 - DOMAIN,banner.alimama.com
@@ -5492,7 +5398,6 @@ payload:
 - DOMAIN,bds.snssdk.com
 - DOMAIN,bdsearch.2345.com
 - DOMAIN,bdsp.x.jd.com
-- DOMAIN,bdyingxiaocms.cdn.bcebos.com
 - DOMAIN,be-ms.teads.tv
 - DOMAIN,be.ads.justpremium.com
 - DOMAIN,be.adserver.yahoo.com
@@ -5579,7 +5484,6 @@ payload:
 - DOMAIN,blisspoint.us-west-2.stinger-ad.bidr.io
 - DOMAIN,blog.ero-advertising.com
 - DOMAIN,blog.intext.ero-advertising.com
-- DOMAIN,blog.popads.net
 - DOMAIN,blogad01.myweb.hinet.net
 - DOMAIN,blogad02.myweb.hinet.net
 - DOMAIN,blogads.com
@@ -5594,7 +5498,6 @@ payload:
 - DOMAIN,blurtrade.pro
 - DOMAIN,bm.alimama.cn
 - DOMAIN,bmvip.alimama.cn
-- DOMAIN,bnr6txockztw.l.adsco.re
 - DOMAIN,bo.goadservices.com
 - DOMAIN,boffoadsapi.com
 - DOMAIN,boilingmadsoup.com
@@ -5664,7 +5567,6 @@ payload:
 - DOMAIN,bs-meta.yandex.ru
 - DOMAIN,bs.l.qq.com
 - DOMAIN,bs.yandex.ru
-- DOMAIN,bskn.pro
 - DOMAIN,bss.pandora.xiaomi.com
 - DOMAIN,btc-veldruno864.pro
 - DOMAIN,btc720-neriva.pro
@@ -5697,7 +5599,6 @@ payload:
 - DOMAIN,c.admaster.com.cn
 - DOMAIN,c.adsco.re
 - DOMAIN,c.adskeeper.co.uk
-- DOMAIN,c.adsymptotic.com
 - DOMAIN,c.adx.2345.com
 - DOMAIN,c.agrantsem.com
 - DOMAIN,c.alimama.com
@@ -5845,7 +5746,6 @@ payload:
 - DOMAIN,cdn-creatives-highwinds-prd.unityads.unity3d.com
 - DOMAIN,cdn-f.adsmoloco.com
 - DOMAIN,cdn-haokanapk.baidu.com
-- DOMAIN,cdn-html.adsfactor.net
 - DOMAIN,cdn-s2s.buysellads.net
 - DOMAIN,cdn-sdk-opt.getui.com
 - DOMAIN,cdn-store-icons-akamai-prd.unityads.unity3d.com.edgekey.net
@@ -5856,7 +5756,6 @@ payload:
 - DOMAIN,cdn.ad1-click.com
 - DOMAIN,cdn.ad4game.com
 - DOMAIN,cdn.adaptv.advertising.com
-- DOMAIN,cdn.adc.eamobile.com
 - DOMAIN,cdn.adk2.co
 - DOMAIN,cdn.adk2.com
 - DOMAIN,cdn.adm.myhayo.com
@@ -5871,7 +5770,6 @@ payload:
 - DOMAIN,cdn.adspirit.de
 - DOMAIN,cdn.adsrvmedia.net
 - DOMAIN,cdn.adstract.com
-- DOMAIN,cdn.adsymptotic.com
 - DOMAIN,cdn.advanseads.com
 - DOMAIN,cdn.advertserve.com
 - DOMAIN,cdn.adviad.com
@@ -5895,7 +5793,6 @@ payload:
 - DOMAIN,cdn.connectad.io
 - DOMAIN,cdn.contentspread.net
 - DOMAIN,cdn.discoveryad.castoola.tv
-- DOMAIN,cdn.doublepimpads.com
 - DOMAIN,cdn.download.sweetpacks.com
 - DOMAIN,cdn.easy-ads.com
 - DOMAIN,cdn.elasticad.net
@@ -5921,7 +5818,6 @@ payload:
 - DOMAIN,cdn.propellerads.com
 - DOMAIN,cdn.puata.info
 - DOMAIN,cdn.purpleads.io
-- DOMAIN,cdn.rdrads.com
 - DOMAIN,cdn.rossoad.com
 - DOMAIN,cdn.serving.ad.org.vn
 - DOMAIN,cdn.smartnews-ads.com
@@ -5977,7 +5873,6 @@ payload:
 - DOMAIN,ceravindo.pro
 - DOMAIN,ceres.iad-03.braze.com
 - DOMAIN,certaganhovento.pro
-- DOMAIN,certificates.godaddy.com
 - DOMAIN,cervatifaro.pro
 - DOMAIN,cervialtolanterna.pro
 - DOMAIN,cervix-ia83.pro
@@ -5997,7 +5892,6 @@ payload:
 - DOMAIN,cfg.adsmogo.com
 - DOMAIN,cfg.flurry.com
 - DOMAIN,cguke-9h64o.ads.tremorhub.com
-- DOMAIN,ch615.wx.11h5.com
 - DOMAIN,chainlotemax-pro-pro.pages.dev
 - DOMAIN,chainovatrade-app.pro
 - DOMAIN,challenge.cityads.com
@@ -6078,7 +5972,6 @@ payload:
 - DOMAIN,click.advertnative.com
 - DOMAIN,click.affiliate.ameba.jp
 - DOMAIN,click.airmalta-mail.com
-- DOMAIN,click.alibaba.com
 - DOMAIN,click.atdmt.com
 - DOMAIN,click.axiatraders.com
 - DOMAIN,click.bes.baidu.com
@@ -6096,7 +5989,6 @@ payload:
 - DOMAIN,click.clktraker.com
 - DOMAIN,click.comm.rcibank.co.uk
 - DOMAIN,click.crm.ba.com
-- DOMAIN,click.d2pass.com
 - DOMAIN,click.dangdang.com
 - DOMAIN,click.dealshark.com
 - DOMAIN,click.digital.metaquestmail.com
@@ -6130,7 +6022,6 @@ payload:
 - DOMAIN,click.infoblox.com
 - DOMAIN,click.interactivebrands.com
 - DOMAIN,click.j-a-net.jp
-- DOMAIN,click.jasmin.com
 - DOMAIN,click.jve.net
 - DOMAIN,click.khingtracking.com
 - DOMAIN,click.kidslivesafe.com
@@ -6155,9 +6046,7 @@ payload:
 - DOMAIN,click.phanquang.vn
 - DOMAIN,click.plista.com
 - DOMAIN,click.qianqian.com
-- DOMAIN,click.rfp.fout.jp
 - DOMAIN,click.runcpa.com
-- DOMAIN,click.sakuralive.com
 - DOMAIN,click.searchnation.net
 - DOMAIN,click.sellmeyourtraffic.com
 - DOMAIN,click.sexmoney.com
@@ -6166,7 +6055,6 @@ payload:
 - DOMAIN,click.ssp.d2c.ne.jp
 - DOMAIN,click.startappservice.com
 - DOMAIN,click.stat.hao.360.cn
-- DOMAIN,click.suning.cn
 - DOMAIN,click.tanx.com
 - DOMAIN,click.tianyaui.com
 - DOMAIN,click.top10sites.com
@@ -6335,11 +6223,9 @@ payload:
 - DOMAIN,cpro.baidustatic.com
 - DOMAIN,cpro.fangtoo.com
 - DOMAIN,cpro.zol.com.cn
-- DOMAIN,cpu-admin.baidu.com
 - DOMAIN,cpu-baidu-com-block.cdn.bcebos.com
 - DOMAIN,cpu.baidu.com
 - DOMAIN,cpucdn.baidu.com
-- DOMAIN,cr-p1.ladsp.com
 - DOMAIN,cr-p16.ladsp.com
 - DOMAIN,cra-arc-gc-ca.noads.biz
 - DOMAIN,crab.baidu.com
@@ -6398,7 +6284,6 @@ payload:
 - DOMAIN,cvr.ad-brix.com
 - DOMAIN,cvrststednarisa.pro
 - DOMAIN,cvt.mydas.mobi
-- DOMAIN,cwcz58vbvwm0.n.adsco.re
 - DOMAIN,cws-iad1.conviva.com
 - DOMAIN,cws-iad4.conviva.com
 - DOMAIN,cyad1.cyworld.com
@@ -6529,7 +6414,6 @@ payload:
 - DOMAIN,delivery06.ad4game.com
 - DOMAIN,demo.adsame.com
 - DOMAIN,demo.adsparc.net
-- DOMAIN,demo.stickyadstv.com
 - DOMAIN,demobl.cityads.com
 - DOMAIN,demr.mspaceads.com
 - DOMAIN,denierac-rentecourt.pro
@@ -6559,7 +6443,6 @@ payload:
 - DOMAIN,df.mob.com
 - DOMAIN,dfe.mic.mob.com
 - DOMAIN,dfp.doubleclick.net
-- DOMAIN,dg9w4mgjy9ro.l.adsco.re
 - DOMAIN,diagnosis.ad.intl.xiaomi.com
 - DOMAIN,diagnosis.ad.xiaomi.com
 - DOMAIN,diff.smartadserver.com
@@ -6588,17 +6471,12 @@ payload:
 - DOMAIN,divavillage.advertserve.com
 - DOMAIN,djurslandglimt.pro
 - DOMAIN,dk.adserver.yahoo.com
-- DOMAIN,dl-vip.bav.baidu.com
-- DOMAIN,dl-vip.pcfaster.baidu.co.th
 - DOMAIN,dl.2345.com
-- DOMAIN,dl.360safe.com
 - DOMAIN,dl.ad-stir.com
 - DOMAIN,dl.adview.cn
 - DOMAIN,dl.btii.cn
 - DOMAIN,dl.kjava.sina.cn
-- DOMAIN,dl.ops.baidu.com
 - DOMAIN,dl.union.ijinshan.com
-- DOMAIN,dl2.bav.baidu.com
 - DOMAIN,dlads.cn
 - DOMAIN,dlsdk.appsflyer.com
 - DOMAIN,dlvr.readserver.net
@@ -6613,7 +6491,6 @@ payload:
 - DOMAIN,dm.mlstat.com
 - DOMAIN,dm.oadz.com
 - DOMAIN,dm.pstatp.com
-- DOMAIN,dm.shouwangba.cn
 - DOMAIN,dm.travelocity.com
 - DOMAIN,dmp.adviad.com
 - DOMAIN,dmp.vlion.cn
@@ -6657,7 +6534,6 @@ payload:
 - DOMAIN,doubleclick.net
 - DOMAIN,doublepimpads.com
 - DOMAIN,down.360.cn
-- DOMAIN,down.360safe.com
 - DOMAIN,down.apps.sina.cn
 - DOMAIN,down.us2.mclick.mobi
 - DOMAIN,down.winads.cn
@@ -6670,9 +6546,7 @@ payload:
 - DOMAIN,download.2345.com
 - DOMAIN,download.350.com
 - DOMAIN,download.56.com
-- DOMAIN,download.88kwp.com
 - DOMAIN,download.adsage.com
-- DOMAIN,download.bav.baidu.com
 - DOMAIN,download.browseraccelerator.com
 - DOMAIN,download.cdn.sharelive.net
 - DOMAIN,download.cdn.torchbrowser.com
@@ -6688,8 +6562,6 @@ payload:
 - DOMAIN,download.mediaget.com
 - DOMAIN,download.qianka.com
 - DOMAIN,download.realtimegaming.com
-- DOMAIN,download.rising.com.cn
-- DOMAIN,download.sd.baidu.com
 - DOMAIN,download.sj.qq.com
 - DOMAIN,download.televisionfanatic.com
 - DOMAIN,download.uc.cn
@@ -6697,7 +6569,6 @@ payload:
 - DOMAIN,download.weatherblink.com
 - DOMAIN,download.wildcard.applovin.com.edgekey.net
 - DOMAIN,download.yesmessenger.com
-- DOMAIN,download.youzu.com
 - DOMAIN,download.ytdownloader.com
 - DOMAIN,download2.marketengines.com
 - DOMAIN,download207.mediafire.com
@@ -6749,7 +6620,6 @@ payload:
 - DOMAIN,dspwin.adsame.com
 - DOMAIN,dt.adsafeprotected.com
 - DOMAIN,dts.crispadvertising.com
-- DOMAIN,dtscout.rtb.adx1.com
 - DOMAIN,dtta.ero-advertising.com
 - DOMAIN,dtvc.adsafeprotected.com
 - DOMAIN,du88.pro
@@ -6763,7 +6633,6 @@ payload:
 - DOMAIN,dw-online.ksosoft.com
 - DOMAIN,dymarionkeldovax.pro
 - DOMAIN,dyn.naiadsystems.com
-- DOMAIN,dyn.wps.cn
 - DOMAIN,dyna.agrantsem.com
 - DOMAIN,dynamic-dns.net
 - DOMAIN,dynamic-trevionsoftware.pro
@@ -6818,7 +6687,6 @@ payload:
 - DOMAIN,edu-ad-test-cdn.cdn.bcebos.com
 - DOMAIN,eduardorodrigues.adv.br
 - DOMAIN,eedclicks.ero-advertising.com
-- DOMAIN,eee.dada8828.com
 - DOMAIN,efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com
 - DOMAIN,ehadvicedev.112.2o7.net
 - DOMAIN,ei.cnzz.com
@@ -6828,7 +6696,6 @@ payload:
 - DOMAIN,ekstrabladetfocus.pro
 - DOMAIN,ekstrablanewsax.pro
 - DOMAIN,eldaranioai-pro.com
-- DOMAIN,elepocial.pro
 - DOMAIN,elevefinoble.pro
 - DOMAIN,eligibility-check.top
 - DOMAIN,eliteclouds.pro
@@ -6905,7 +6772,6 @@ payload:
 - DOMAIN,eu.event.cmp.advertising.com
 - DOMAIN,eu.track.digitaladsystems.com
 - DOMAIN,eu2.madsone.com
-- DOMAIN,euiofapbmmtw.l.adsco.re
 - DOMAIN,eul.s.360.cn
 - DOMAIN,euniverseads.com
 - DOMAIN,eurolium.pro
@@ -6976,7 +6842,6 @@ payload:
 - DOMAIN,fastlane-adv.rubiconproject.com
 - DOMAIN,fasts-downloads.com
 - DOMAIN,fata.ero-advertising.com
-- DOMAIN,fathed.pro
 - DOMAIN,fav.simba.taobao.com
 - DOMAIN,fcanr.tracking.miui.com
 - DOMAIN,fcb8.mobi
@@ -6987,7 +6852,6 @@ payload:
 - DOMAIN,fdkss.sbs
 - DOMAIN,fds.api.moji.com
 - DOMAIN,feed-image.baidu.com
-- DOMAIN,feed.baidu.com
 - DOMAIN,feedads.g.doubleclick.net
 - DOMAIN,feedback.uc.cn
 - DOMAIN,feeds.wise-click.com
@@ -7397,7 +7261,6 @@ payload:
 - DOMAIN,helderwinstode-click.pages.dev
 - DOMAIN,helmvoradvisors.store
 - DOMAIN,help.cnzz.com
-- DOMAIN,help.juicyads.com
 - DOMAIN,helvetiacoin.pro
 - DOMAIN,hercules.iad.appboy.com
 - DOMAIN,hexagon-analytics.com
@@ -7432,8 +7295,6 @@ payload:
 - DOMAIN,hmma.baidu.com
 - DOMAIN,hnb2c.adsame.com
 - DOMAIN,homecoveika.pro
-- DOMAIN,homepage.adnxs.com
-- DOMAIN,homepage2.adnxs.com
 - DOMAIN,honeycomb.wps.cn
 - DOMAIN,hoplink.ksosoft.com
 - DOMAIN,hornsherredglimt.pro
@@ -7536,7 +7397,6 @@ payload:
 - DOMAIN,i16-tb.isnssdk.com
 - DOMAIN,i16-tb.isnssdk.com.edgekey.net
 - DOMAIN,i18q.admaster.com.cn
-- DOMAIN,i4amb9u1wymi.l.adsco.re
 - DOMAIN,i79zj-tzyj9.ads.tremorhub.com
 - DOMAIN,i9.pro
 - DOMAIN,iab-imp-gateway.supersonicads.com
@@ -7664,7 +7524,6 @@ payload:
 - DOMAIN,imgg.adskeeper.co.uk
 - DOMAIN,imgs.adverticum.net
 - DOMAIN,imgs.dlads.cn
-- DOMAIN,imgs.jads.co
 - DOMAIN,imgx.mediav.com
 - DOMAIN,immediate-pro-capex-it.com
 - DOMAIN,immediate-pro-capex-it.net
@@ -7777,8 +7636,6 @@ payload:
 - DOMAIN,irpmt.mail.163.com
 - DOMAIN,is-gateway.supersonicads.com
 - DOMAIN,is-tracking-pixel-api-prod.appspot.com
-- DOMAIN,isafe.pro
-- DOMAIN,isite.baidu.com
 - DOMAIN,isub.snssdk.com
 - DOMAIN,it.adserver.yahoo.com
 - DOMAIN,it.erosadv.com
@@ -7846,7 +7703,6 @@ payload:
 - DOMAIN,js.ad-score.com
 - DOMAIN,js.ad-stir.com
 - DOMAIN,js.ad7.com
-- DOMAIN,js.adnxs.com
 - DOMAIN,js.adscale.de
 - DOMAIN,js.adserverpub.com
 - DOMAIN,js.adsonar.com
@@ -8154,8 +8010,6 @@ payload:
 - DOMAIN,m.anycast.adnxs.com
 - DOMAIN,m.api.baifendian.com
 - DOMAIN,m.aty.cp45.ott.cibntv.net
-- DOMAIN,m.baidu.com.yiqisee.cn
-- DOMAIN,m.baidu.com.zhiduo.org
 - DOMAIN,m.beacon.sina.com.cn
 - DOMAIN,m.cityads.com
 - DOMAIN,m.clkservice.youdao.com
@@ -8220,7 +8074,6 @@ payload:
 - DOMAIN,majetownia-pl.pro
 - DOMAIN,majetownia.pro
 - DOMAIN,mammut.vlion.cn
-- DOMAIN,manage.juicyads.com
 - DOMAIN,mangaadsnetwork.pics
 - DOMAIN,manifest-server.naiadsystems.com
 - DOMAIN,mantis.autoads.asia
@@ -8295,10 +8148,8 @@ payload:
 - DOMAIN,media-api.maio.jp
 - DOMAIN,media.adrcdn.com
 - DOMAIN,media.ads.gfsrv.net
-- DOMAIN,media.adsymptotic.com
 - DOMAIN,media.boomads.com
 - DOMAIN,media.easyads.bg
-- DOMAIN,media.joinupads.com
 - DOMAIN,media.mobpartner.mobi
 - DOMAIN,media.mydas.mobi
 - DOMAIN,media.proadscdn.com
@@ -8307,7 +8158,6 @@ payload:
 - DOMAIN,mediad2.jp
 - DOMAIN,mediation.adnxs.com
 - DOMAIN,mediav.com
-- DOMAIN,mediav.com.cn
 - DOMAIN,mediavisor.doubleclick.net
 - DOMAIN,medleyads.com
 - DOMAIN,medyanetads.com
@@ -8406,7 +8256,6 @@ payload:
 - DOMAIN,mobile-browser.me
 - DOMAIN,mobile-sdk-resources.jumio.com
 - DOMAIN,mobile-static.adsafeprotected.com
-- DOMAIN,mobile.adnxs.com
 - DOMAIN,mobile.adsafeprotected.com
 - DOMAIN,mobile.analytics.wildtangent.com
 - DOMAIN,mobile.anycast.adnxs.com
@@ -8486,7 +8335,6 @@ payload:
 - DOMAIN,msn.oewabox.at
 - DOMAIN,msn.serving-sys.com
 - DOMAIN,msn.tns-cs.net
-- DOMAIN,msoftdl.360.cn
 - DOMAIN,mssdk-bu.bytedance.com
 - DOMAIN,mssdk.bytedance.com
 - DOMAIN,mssdk.volces.com
@@ -8684,7 +8532,6 @@ payload:
 - DOMAIN,ns-strategy.cdn.bcebos.com
 - DOMAIN,ns1.cnzz.com
 - DOMAIN,ns2.cnzz.com
-- DOMAIN,ns7.adk2x.com
 - DOMAIN,ns8.adk2x.com
 - DOMAIN,nsads.hotwired.com
 - DOMAIN,nsads.sv.publicus.com
@@ -8737,7 +8584,6 @@ payload:
 - DOMAIN,oeeee.adsame.com
 - DOMAIN,oestefinenciotech.pro
 - DOMAIN,of.inviziads.com
-- DOMAIN,ofeetles.pro
 - DOMAIN,offers.propellerads.com
 - DOMAIN,offerx.pro
 - DOMAIN,office365-eu-update.com
@@ -8746,7 +8592,6 @@ payload:
 - DOMAIN,offmsg.umeng.com
 - DOMAIN,og0d.animeadsacademy.pics
 - DOMAIN,ogads-pa.googleapis.com
-- DOMAIN,oia.zhihu.com
 - DOMAIN,okafintralis.pro
 - DOMAIN,okvip.pro
 - DOMAIN,olarkmedawi.pro
@@ -8810,7 +8655,6 @@ payload:
 - DOMAIN,openadsnetwork.com
 - DOMAIN,openapi-news.meizu.com
 - DOMAIN,openapi.cymera.com
-- DOMAIN,openbox.mobilem.360.cn
 - DOMAIN,openjmacs.m.taobao.com
 - DOMAIN,openrcv.baidu.com
 - DOMAIN,opensdk.wlanbanlv.com
@@ -8835,7 +8679,6 @@ payload:
 - DOMAIN,orencia.pflexads.com
 - DOMAIN,orfw.adsafeprotected.com
 - DOMAIN,org-upgrade.com
-- DOMAIN,origin-ads.exdynsrv.com
 - DOMAIN,origin-ads.exoclick.com
 - DOMAIN,orion.iad.appboy.com
 - DOMAIN,orkestria-click.pages.dev
@@ -8893,7 +8736,6 @@ payload:
 - DOMAIN,p0-ad.byteimg.com
 - DOMAIN,p0-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p0-orange.byteorge.com
-- DOMAIN,p0.tribution.mobi
 - DOMAIN,p1-ad-sign.byteimg.com
 - DOMAIN,p1-ad.adbkwai.com
 - DOMAIN,p1-ad.adkwai.com
@@ -8906,7 +8748,6 @@ payload:
 - DOMAIN,p1-lm.adukwai.com
 - DOMAIN,p1-orange.byteorge.com
 - DOMAIN,p1.adkwai.com
-- DOMAIN,p1.tribution.mobi
 - DOMAIN,p10-ad-sign.byteimg.com
 - DOMAIN,p10-ad.adbkwai.com
 - DOMAIN,p10-ad.adkwai.com
@@ -8988,7 +8829,6 @@ payload:
 - DOMAIN,p2-lm.adukwai.com
 - DOMAIN,p2-orange.byteorge.com
 - DOMAIN,p2.l.qq.com
-- DOMAIN,p2.tribution.mobi
 - DOMAIN,p20-ad-sign.byteimg.com
 - DOMAIN,p20-ad.adbkwai.com
 - DOMAIN,p20-ad.adkwai.com
@@ -9070,7 +8910,6 @@ payload:
 - DOMAIN,p3.adhitzads.com
 - DOMAIN,p3.adkwai.com
 - DOMAIN,p3.l.qq.com
-- DOMAIN,p3.tribution.mobi
 - DOMAIN,p30-ad-sign.byteimg.com
 - DOMAIN,p30-ad.adbkwai.com
 - DOMAIN,p30-ad.adkwai.com
@@ -9094,7 +8933,6 @@ payload:
 - DOMAIN,p4-ad.byteimg.com
 - DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p4-orange.byteorge.com
-- DOMAIN,p4.tribution.mobi
 - DOMAIN,p4dt2-0pwq8.ads.tremorhub.com
 - DOMAIN,p4dt2-4nrdw.ads.tremorhub.com
 - DOMAIN,p4dt2-8d2sv.ads.tremorhub.com
@@ -9110,7 +8948,6 @@ payload:
 - DOMAIN,p5-ad.byteimg.com
 - DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p5-orange.byteorge.com
-- DOMAIN,p5.tribution.mobi
 - DOMAIN,p6-ad-sign.byteimg.com
 - DOMAIN,p6-ad.adbkwai.com
 - DOMAIN,p6-ad.adkwai.com
@@ -9118,7 +8955,6 @@ payload:
 - DOMAIN,p6-ad.byteimg.com
 - DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p6-orange.byteorge.com
-- DOMAIN,p6.tribution.mobi
 - DOMAIN,p66-ad.adkwai.com
 - DOMAIN,p7-ad-sign.byteimg.com
 - DOMAIN,p7-ad.adbkwai.com
@@ -9127,7 +8963,6 @@ payload:
 - DOMAIN,p7-ad.byteimg.com
 - DOMAIN,p7-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p7-orange.byteorge.com
-- DOMAIN,p7.tribution.mobi
 - DOMAIN,p8-ad-sign.byteimg.com
 - DOMAIN,p8-ad.adbkwai.com
 - DOMAIN,p8-ad.adkwai.com
@@ -9135,7 +8970,6 @@ payload:
 - DOMAIN,p8-ad.byteimg.com
 - DOMAIN,p8-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p8-orange.byteorge.com
-- DOMAIN,p8.tribution.mobi
 - DOMAIN,p9-ad-sign.byteimg.com
 - DOMAIN,p9-ad.adbkwai.com
 - DOMAIN,p9-ad.adkwai.com
@@ -9143,7 +8977,6 @@ payload:
 - DOMAIN,p9-ad.byteimg.com
 - DOMAIN,p9-be-pack-sign.pglstatp-toutiao.com
 - DOMAIN,p9-orange.byteorge.com
-- DOMAIN,p9.tribution.mobi
 - DOMAIN,paa-reporting-advertising.amazon
 - DOMAIN,paas-push-api.immomo.com
 - DOMAIN,pactodeudencia.pro
@@ -9204,7 +9037,6 @@ payload:
 - DOMAIN,partner.pelikan.cz
 - DOMAIN,partner.sbaffiliates.com
 - DOMAIN,partner.shareaholic.com
-- DOMAIN,partner.sitemaji.com
 - DOMAIN,partner.tagscreator.com
 - DOMAIN,partnerad.l.doubleclick.net
 - DOMAIN,partnerad.l.google.com
@@ -9224,7 +9056,6 @@ payload:
 - DOMAIN,pc.mobad.ijinshan.com
 - DOMAIN,pc.stgowan.com
 - DOMAIN,pc.videoclick.baidu.com
-- DOMAIN,pc.yingshi.tcclick.1kxun.mobi
 - DOMAIN,pc031-edgup.ads.tremorhub.com
 - DOMAIN,pc051-k4snh.ads.tremorhub.com
 - DOMAIN,pc083-0qo9e.ads.tremorhub.com
@@ -9347,7 +9178,6 @@ payload:
 - DOMAIN,planpathkleis.pro
 - DOMAIN,plataformadeinvestimentos.pro
 - DOMAIN,platform-api.sharethis.com
-- DOMAIN,platform.adsymptotic.com
 - DOMAIN,play.adsparc.com
 - DOMAIN,play.b52club.mobi
 - DOMAIN,play.sunmediaads.com
@@ -9381,7 +9211,6 @@ payload:
 - DOMAIN,polsocrescianza-it.pro
 - DOMAIN,polymorphicads.jp
 - DOMAIN,pop-dev.ad4game.com
-- DOMAIN,pop.ero-advertising.com
 - DOMAIN,pop.redirect.adsjudo.com
 - DOMAIN,popacs.ero-advertising.com
 - DOMAIN,popads.ero-advertising.com
@@ -9393,7 +9222,6 @@ payload:
 - DOMAIN,popunder.adsrevenue.net
 - DOMAIN,popup.msn.com
 - DOMAIN,porchadvertise.com
-- DOMAIN,portal.adsfactor.net
 - DOMAIN,portesca-ai.pro
 - DOMAIN,portionier-moye.pro
 - DOMAIN,portmarzeai.pro
@@ -9485,7 +9313,6 @@ payload:
 - DOMAIN,promotionalads.yahoo.co.jp
 - DOMAIN,promptexorexai.pro
 - DOMAIN,pronetadvertising.com
-- DOMAIN,propellerad.adk2x.com
 - DOMAIN,propellerads.com
 - DOMAIN,prosnazew.pro
 - DOMAIN,prosperaourodinamica.pro
@@ -9494,7 +9321,6 @@ payload:
 - DOMAIN,proton-int.flurry.com
 - DOMAIN,proton.flurry.com
 - DOMAIN,proue-rendalia.pro
-- DOMAIN,provincia.adnxs.com
 - DOMAIN,proximityads.flipcorp.com
 - DOMAIN,proximus-ai.pro
 - DOMAIN,proxy-mob-cld.alicdn.com
@@ -9588,7 +9414,6 @@ payload:
 - DOMAIN,qhm2.cnzz.com
 - DOMAIN,qianclick.baidu.com
 - DOMAIN,qianlong.adsame.com
-- DOMAIN,qihoo.cn
 - DOMAIN,qijywei.pro
 - DOMAIN,qikdownloads.com
 - DOMAIN,qlplatformtech.pro
@@ -9636,7 +9461,6 @@ payload:
 - DOMAIN,r.msn.com
 - DOMAIN,r.refinedads.com
 - DOMAIN,r.teads.tv
-- DOMAIN,r.wallstrads.com
 - DOMAIN,r2.adwo.com
 - DOMAIN,r3.adwo.com
 - DOMAIN,ra.gtimg.com
@@ -9645,7 +9469,6 @@ payload:
 - DOMAIN,rad.msn.com
 - DOMAIN,rad.reporo.net
 - DOMAIN,raddus.bayescom.com
-- DOMAIN,radio.stickyadstv.com
 - DOMAIN,radomkaposel.pro
 - DOMAIN,rads.msn.com
 - DOMAIN,rads.stackoverflow.com
@@ -9664,7 +9487,6 @@ payload:
 - DOMAIN,rampidads.com
 - DOMAIN,rapportance.pro
 - DOMAIN,rata.ero-advertising.com
-- DOMAIN,rationalan.pro
 - DOMAIN,ravelizio.pro
 - DOMAIN,ravolizio.pro
 - DOMAIN,rayli.adsame.com
@@ -9674,7 +9496,6 @@ payload:
 - DOMAIN,rcm-eu.amazon-adsystem.com
 - DOMAIN,rcm-fe.amazon-adsystem.com
 - DOMAIN,rcm-na.amazon-adsystem.com
-- DOMAIN,rcv.a-i-ad.com
 - DOMAIN,rcv.aiclk.com
 - DOMAIN,rcv.mobad.ijinshan.com
 - DOMAIN,rcv.union-wifi.com
@@ -9814,7 +9635,6 @@ payload:
 - DOMAIN,romanexgpt-click.pages.dev
 - DOMAIN,romezia.pro
 - DOMAIN,romezio.pro
-- DOMAIN,rosemand.pro
 - DOMAIN,rospudazew.pro
 - DOMAIN,rotanev.iad-03.braze.com
 - DOMAIN,rotator.beginads.com
@@ -10179,7 +9999,6 @@ payload:
 - DOMAIN,script.mclick.mobi
 - DOMAIN,script.proadscdn.com
 - DOMAIN,scrollingads.hustlermegapass.com
-- DOMAIN,sd.360.cn
 - DOMAIN,sdapprecv.app.cntvwb.cn
 - DOMAIN,sdfp.snssdk.com
 - DOMAIN,sdk-02.moengage.com
@@ -10287,7 +10106,6 @@ payload:
 - DOMAIN,sdk.starbolt.io
 - DOMAIN,sdk.stat.foreign.nearme.com.cn
 - DOMAIN,sdk.streamrail.com
-- DOMAIN,sdk.talkingdata.com
 - DOMAIN,sdk.tf.360.cn
 - DOMAIN,sdk.tianmu.mobi
 - DOMAIN,sdk.upush.co
@@ -10335,7 +10153,6 @@ payload:
 - DOMAIN,secure.adnxs.com
 - DOMAIN,secure.ads.placeiq.com
 - DOMAIN,secure.analytics.ihg.com
-- DOMAIN,secure.juicyads.com
 - DOMAIN,secure.leadback.advertising.com
 - DOMAIN,secure.mediav.com
 - DOMAIN,secure.medleyads.com
@@ -10389,14 +10206,12 @@ payload:
 - DOMAIN,service.ad.duomi.com
 - DOMAIN,service.jiagu.360.cn
 - DOMAIN,servicer.adskeeper.co.uk
-- DOMAIN,servicer.traffic-media.co.uk
 - DOMAIN,services.insurads.com
 - DOMAIN,serving.ad.org.vn
 - DOMAIN,sestat.baidu.com
 - DOMAIN,settings-analytics.hotstar.com
 - DOMAIN,setup.advancedcleaner.com
 - DOMAIN,seure-update.fartit.com
-- DOMAIN,sf.adsfactor.net
 - DOMAIN,sf.vserv.mobi
 - DOMAIN,sf1-be-pack.pglstatp-toutiao.com
 - DOMAIN,sf3-be-pack.pglstatp-toutiao.com
@@ -10417,7 +10232,6 @@ payload:
 - DOMAIN,sgp.smartadserver.com
 - DOMAIN,sgpixel.adsafeprotected.com
 - DOMAIN,sgsnssdk.com.edgekey.net
-- DOMAIN,shadu.baidu.com
 - DOMAIN,shake.360.cn
 - DOMAIN,shake.f.360.cn
 - DOMAIN,shapez.gameads.io
@@ -10426,7 +10240,6 @@ payload:
 - DOMAIN,share-stores.com
 - DOMAIN,share.baidu.com
 - DOMAIN,share.mob.com
-- DOMAIN,share.sharegames.info
 - DOMAIN,sharebar.addthiscdn.com
 - DOMAIN,shared-download.com
 - DOMAIN,shared.iad.appboy.com
@@ -10439,7 +10252,6 @@ payload:
 - DOMAIN,shopcoveika.pro
 - DOMAIN,shoppingads.com
 - DOMAIN,short-share.com
-- DOMAIN,shouji.360.cn
 - DOMAIN,show-3.mediav.com
 - DOMAIN,show-f.mediav.com
 - DOMAIN,show-g.mediav.com
@@ -10648,7 +10460,6 @@ payload:
 - DOMAIN,st.ad.adnow.com
 - DOMAIN,st.ad.smaclick.com
 - DOMAIN,st.admin.iad.eclick.vn
-- DOMAIN,st.adnxs.com
 - DOMAIN,st.adsplay.net
 - DOMAIN,st.n.ads2-adnow.com
 - DOMAIN,st.pay-click.ru
@@ -10707,7 +10518,6 @@ payload:
 - DOMAIN,static.adsplay.net
 - DOMAIN,static.adverge.ir
 - DOMAIN,static.adwo.com
-- DOMAIN,static.adxadserv.com
 - DOMAIN,static.alimama.com
 - DOMAIN,static.doubleclick.net
 - DOMAIN,static.download.mclick.mobi
@@ -10716,11 +10526,9 @@ payload:
 - DOMAIN,static.googleadsserving.cn
 - DOMAIN,static.i.mediav.com
 - DOMAIN,static.ifa.camads.net
-- DOMAIN,static.inter1ads.com
 - DOMAIN,static.inviziads.com
 - DOMAIN,static.jcvba.com
 - DOMAIN,static.ju.mediav.com
-- DOMAIN,static.juicyads.com
 - DOMAIN,static.jupin.mediav.com
 - DOMAIN,static.l3.cdn.adsucks.com
 - DOMAIN,static.mediav.com
@@ -10746,7 +10554,6 @@ payload:
 - DOMAIN,stats.g.doubleclick.net
 - DOMAIN,stats.guess.tf.360.cn
 - DOMAIN,stats.ipinyou.com
-- DOMAIN,stats.juicyads.com
 - DOMAIN,stats.l.doubleclick.net
 - DOMAIN,stats.mokeedev.com
 - DOMAIN,stats.netsolads.com
@@ -10828,7 +10635,6 @@ payload:
 - DOMAIN,supersonicads-a.akamaihd.net
 - DOMAIN,supersonicads.com
 - DOMAIN,support.browser.heytapmobi.com
-- DOMAIN,support.stickyadstv.com
 - DOMAIN,sureads.com
 - DOMAIN,survey.admaster.com.cn
 - DOMAIN,survey.g.doubleclick.net
@@ -10868,15 +10674,9 @@ payload:
 - DOMAIN,sync-share.com
 - DOMAIN,sync.ad-stir.com
 - DOMAIN,sync.adaptv.advertising.com
-- DOMAIN,sync.adk2x.com
 - DOMAIN,sync.ads.yieldmo.com
-- DOMAIN,sync.adsniper.ru
 - DOMAIN,sync.adspruce.com
-- DOMAIN,sync.adsrvmedia.adk2x.com
-- DOMAIN,sync.adstract.adk2x.com
 - DOMAIN,sync.adviad.com
-- DOMAIN,sync.adx.adnxs.com
-- DOMAIN,sync.ero-advertising.com
 - DOMAIN,sync.monarchads.com
 - DOMAIN,sync.smartadserver.com
 - DOMAIN,sync.teads.tv
@@ -10887,18 +10687,15 @@ payload:
 - DOMAIN,syndication-gceuw1.exoclick.com
 - DOMAIN,syndication-p.exoclick.com
 - DOMAIN,syndication-whk1.exoclick.com
-- DOMAIN,syndication.adk2x.com
 - DOMAIN,syndication.adlinknetwork.vn
 - DOMAIN,syndication.advertiserurl.com
 - DOMAIN,syndication.cntrafficpro.com
-- DOMAIN,syndication.ero-advertising.com
 - DOMAIN,syndication.exdynsrv.com
 - DOMAIN,syndication.exoclick.com
 - DOMAIN,syndication.exosrv.com
 - DOMAIN,syndication.intel.com
 - DOMAIN,syndication.jsadapi.com
 - DOMAIN,syndication.optimizesrv.com
-- DOMAIN,syndication.realsrv.com
 - DOMAIN,syndication.traffichaus.com
 - DOMAIN,syndication.trafficreps.com
 - DOMAIN,syzbh66.xyz
@@ -10997,7 +10794,6 @@ payload:
 - DOMAIN,tdc.advertorials.dk
 - DOMAIN,tdcv3.talkingdata.net
 - DOMAIN,tdsdk.cpatrk.net
-- DOMAIN,tdwv1.talkingdata.com
 - DOMAIN,te.advance.net
 - DOMAIN,te.stamfordadvocate.com
 - DOMAIN,teads-match.dotomi.com
@@ -11100,7 +10896,6 @@ payload:
 - DOMAIN,tk2.advlion.com
 - DOMAIN,tkads.millemedia.de
 - DOMAIN,tl.oneway.mobi
-- DOMAIN,tm.ad-srv.net
 - DOMAIN,tm.ads.sportradar.com
 - DOMAIN,tm.r-ad.ne.jp
 - DOMAIN,tm2.r-ad.ne.jp
@@ -11188,7 +10983,6 @@ payload:
 - DOMAIN,tra2.api.baifendian.com
 - DOMAIN,trace.690.co
 - DOMAIN,trace.ad7.com
-- DOMAIN,trace.ledu.com
 - DOMAIN,trace.m1905.cn
 - DOMAIN,trace.qq.com
 - DOMAIN,trace.rtbasia.com
@@ -11216,7 +11010,6 @@ payload:
 - DOMAIN,track.uc.cn
 - DOMAIN,track.wesdk.co
 - DOMAIN,track.xapads.com
-- DOMAIN,trackadsb1.com
 - DOMAIN,tracker-api.my.com
 - DOMAIN,tracker.baidu.com
 - DOMAIN,tracker.ero-advertising.com
@@ -11272,7 +11065,6 @@ payload:
 - DOMAIN,traffic.buyservices.com
 - DOMAIN,traffic.emsservice.de
 - DOMAIN,traffic.focuusing.com
-- DOMAIN,traffic.fstsrv.com
 - DOMAIN,traffic.getmyads.com
 - DOMAIN,traffic.hyteck.de
 - DOMAIN,traffic.mindviz.com
@@ -11301,7 +11093,6 @@ payload:
 - DOMAIN,trk-pcweb.api.zaloapp.com
 - DOMAIN,trk.4ff.pro
 - DOMAIN,trk.hot-mob.com
-- DOMAIN,trk.obix.pro
 - DOMAIN,trk.superads.cn
 - DOMAIN,trkprod.upst86.com
 - DOMAIN,trocadaria-pt.pro
@@ -11349,7 +11140,6 @@ payload:
 - DOMAIN,tw2.adserver.yahoo.com
 - DOMAIN,twierdzazyskonir.pro
 - DOMAIN,twitter.cm
-- DOMAIN,two.stickyadstv.com
 - DOMAIN,tx-ad.a.yximgs.com
 - DOMAIN,tx-cfg-u1.ubixioe.com
 - DOMAIN,tx-data-u1.ubixioe.com
@@ -11434,7 +11224,6 @@ payload:
 - DOMAIN,union.sogou.com
 - DOMAIN,unionai.pro
 - DOMAIN,unionimage.baidu.com
-- DOMAIN,unionsug.baidu.com
 - DOMAIN,uniontradeplatform.pro
 - DOMAIN,unitplus-ki.pro
 - DOMAIN,unityads.unity.cn
@@ -11484,7 +11273,6 @@ payload:
 - DOMAIN,update.wo.gumgum.com
 - DOMAIN,update.wps.cn
 - DOMAIN,update.wtag.adaptv.advertising.com
-- DOMAIN,updates.guitar-pro.com
 - DOMAIN,updatesdk.avlyun.com
 - DOMAIN,updatesecure.pro
 - DOMAIN,upfile-drcn.platform.hicloud.com
@@ -11494,7 +11282,6 @@ payload:
 - DOMAIN,upgrade.api.my7v.com
 - DOMAIN,upgrade.mishop.pandora.xiaomi.com
 - DOMAIN,upgrade.thejeu.com
-- DOMAIN,upgrade.xl9.xunlei.com
 - DOMAIN,upoll.umengcloud.com
 - DOMAIN,uppyads.com
 - DOMAIN,ups.analytics.yahoo.com
@@ -12001,13 +11788,10 @@ payload:
 - DOMAIN,vz-cdn.trafficjunky.net
 - DOMAIN,vz-cdn2.trafficjunky.net
 - DOMAIN,vznosnatel.pro
-- DOMAIN,w.adsco.re
 - DOMAIN,w.cnzz.com
 - DOMAIN,w.extreme-dm.com
 - DOMAIN,w.fancyapi.com
-- DOMAIN,w.gdown.baidu.com
 - DOMAIN,w.l.qq.com
-- DOMAIN,w.x.baidu.com
 - DOMAIN,w0.extreme-dm.com
 - DOMAIN,w0.gskwai.com
 - DOMAIN,w1.extreme-dm.com
@@ -12048,7 +11832,6 @@ payload:
 - DOMAIN,walle.bayescom.com
 - DOMAIN,wallet.advcash.com
 - DOMAIN,wan.2345.com
-- DOMAIN,wan.adk2x.com
 - DOMAIN,wangmeng.baidu.com
 - DOMAIN,wap.hot-mob.com
 - DOMAIN,wapwbclick.mobile.sina.cn
@@ -12098,7 +11881,6 @@ payload:
 - DOMAIN,websdk.moengage.com
 - DOMAIN,websgsadvert.sanguosha.com
 - DOMAIN,webview.unityads.unity3d.com
-- DOMAIN,weishi.baidu.com
 - DOMAIN,weixin.renrenying.com
 - DOMAIN,wenku-cms.bj.bcebos.com
 - DOMAIN,wer.qdwght.com
@@ -12133,7 +11915,6 @@ payload:
 - DOMAIN,wislokalatarnia.pro
 - DOMAIN,wkraodglos.pro
 - DOMAIN,wks.ero-advertising.com
-- DOMAIN,wlaph4nlrn63.l.adsco.re
 - DOMAIN,wlb1.cdn.stickyadstv.com.akadns.net
 - DOMAIN,wlb2.cdn.stickyadstv.com.akadns.net
 - DOMAIN,wlneteller.adsrv.eacdn.com
@@ -12255,7 +12036,6 @@ payload:
 - DOMAIN,www.2fflatfee.ero-advertising.com
 - DOMAIN,www.2fspeedclicks.ero-advertising.com
 - DOMAIN,www.30avapro.pro
-- DOMAIN,www.360.cn
 - DOMAIN,www.360ads.com
 - DOMAIN,www.3ds.ero-advertising.com
 - DOMAIN,www.4anners.ero-advertising.com
@@ -12321,7 +12101,6 @@ payload:
 - DOMAIN,www.adf.ero-advertising.com
 - DOMAIN,www.adfpaces.ero-advertising.com
 - DOMAIN,www.adipexai.pro
-- DOMAIN,www.adk2x.com
 - DOMAIN,www.admarket.mobi
 - DOMAIN,www.admaster.com.cn
 - DOMAIN,www.adnxs.com
@@ -12343,7 +12122,6 @@ payload:
 - DOMAIN,www.adsbtrk.com
 - DOMAIN,www.adscampaign.com
 - DOMAIN,www.adscience.nl
-- DOMAIN,www.adsco.re
 - DOMAIN,www.adsedo.com
 - DOMAIN,www.adselector.com
 - DOMAIN,www.adsensecustomsearchads.com
@@ -12362,7 +12140,6 @@ payload:
 - DOMAIN,www.adskeeper.co.uk
 - DOMAIN,www.adsmogo.com
 - DOMAIN,www.adsmogo.net
-- DOMAIN,www.adsniper.ru
 - DOMAIN,www.adsoftware.com
 - DOMAIN,www.adsota.com
 - DOMAIN,www.adspacds.ero-advertising.com
@@ -12378,16 +12155,12 @@ payload:
 - DOMAIN,www.adspics.com
 - DOMAIN,www.adsplay.net
 - DOMAIN,www.adspoll.com
-- DOMAIN,www.adspyglass.com
-- DOMAIN,www.adsrvmedia.adk2x.com
 - DOMAIN,www.adsrvr.org
 - DOMAIN,www.adsspaces.ero-advertising.com
 - DOMAIN,www.adstaces.ero-advertising.com
 - DOMAIN,www.adstogo.com
-- DOMAIN,www.adstract.adk2x.com
 - DOMAIN,www.adsupply.com
 - DOMAIN,www.adsupplyads.com
-- DOMAIN,www.adsymptotic.com
 - DOMAIN,www.adszooks.com
 - DOMAIN,www.adt.com.vn
 - DOMAIN,www.adv.axiatraders.com
@@ -12401,7 +12174,6 @@ payload:
 - DOMAIN,www.adventuroushome.com
 - DOMAIN,www.adversal.com
 - DOMAIN,www.adversalservers.com
-- DOMAIN,www.adverster.com
 - DOMAIN,www.adverterenbijrtl.nl
 - DOMAIN,www.adverterenbijsbs.nl
 - DOMAIN,www.adverterenzeeland.nl
@@ -12419,7 +12191,6 @@ payload:
 - DOMAIN,www.adw.ero-advertising.com
 - DOMAIN,www.adwo.com
 - DOMAIN,www.adwpaces.ero-advertising.com
-- DOMAIN,www.adx.adnxs.com
 - DOMAIN,www.aegiscorporateadvisory.digital
 - DOMAIN,www.aegtegarantning.pro
 - DOMAIN,www.africapital-ai.pro
@@ -12750,7 +12521,6 @@ payload:
 - DOMAIN,www.cortextradeix.pro
 - DOMAIN,www.corvus-intelligence.pro
 - DOMAIN,www.cpmadvisors.com
-- DOMAIN,www.cpro.baidu.com
 - DOMAIN,www.credolano-click.pages.dev
 - DOMAIN,www.cresta-ahorranza.pro
 - DOMAIN,www.crestmont-capital.pro
@@ -12820,7 +12590,6 @@ payload:
 - DOMAIN,www.doubleclick.com
 - DOMAIN,www.doubleclick.ne.jp
 - DOMAIN,www.doubleclick.net
-- DOMAIN,www.doublepimpads.com
 - DOMAIN,www.down1oads.com
 - DOMAIN,www.download.inboxace.com
 - DOMAIN,www.download.televisionfanatic.com
@@ -12828,7 +12597,6 @@ payload:
 - DOMAIN,www.downloads-whatsapp.com
 - DOMAIN,www.downloads.fmcgtp.com
 - DOMAIN,www.dracennify.pro
-- DOMAIN,www.dropped-click.com
 - DOMAIN,www.dsads123a.is-best.net
 - DOMAIN,www.dtta.ero-advertising.com
 - DOMAIN,www.ducatwick-data.pro
@@ -13443,7 +13211,6 @@ payload:
 - DOMAIN,www.polsocrescianza-it.pro
 - DOMAIN,www.popacs.ero-advertising.com
 - DOMAIN,www.popads.ero-advertising.com
-- DOMAIN,www.popads.net
 - DOMAIN,www.popadvert.com
 - DOMAIN,www.portesca-ai.pro
 - DOMAIN,www.portionier-moye.pro
@@ -13455,7 +13222,6 @@ payload:
 - DOMAIN,www.postads24.com
 - DOMAIN,www.postnewsads.com
 - DOMAIN,www.poundledgerix-uk.pro
-- DOMAIN,www.poweredbyliquidfire.mobi
 - DOMAIN,www.pravix-ai.pro
 - DOMAIN,www.prebid.adnxs.com
 - DOMAIN,www.predictivadvertising.com
@@ -13710,7 +13476,6 @@ payload:
 - DOMAIN,www.steenbergen.web.ero-advertising.com
 - DOMAIN,www.steenluxeris.pro
 - DOMAIN,www.stewardonadvisors.space
-- DOMAIN,www.stickyadstv.com
 - DOMAIN,www.stjernerendem-click.pages.dev
 - DOMAIN,www.stock3ai-system.pro
 - DOMAIN,www.stonecredholm-click.pages.dev
@@ -13799,7 +13564,6 @@ payload:
 - DOMAIN,www.tpaokazanc.pro
 - DOMAIN,www.tpaoyatirimprogrami.pro
 - DOMAIN,www.track.adsfast.com
-- DOMAIN,www.trackadsb1.com
 - DOMAIN,www.tracking.beginads.com
 - DOMAIN,www.tracking.ero-advertising.com
 - DOMAIN,www.trackkionexxp.pro
@@ -14183,7 +13947,6 @@ payload:
 - DOMAIN,yukselaxivon-pro.com
 - DOMAIN,yumao.puata.info
 - DOMAIN,yx.wucheshu.top
-- DOMAIN,yzzp6uymvil4.l.adsco.re
 - DOMAIN,z-eu.amazon-adsystem.com
 - DOMAIN,z-na.amazon-adsystem.com
 - DOMAIN,z.blogads.com
@@ -14204,7 +13967,6 @@ payload:
 - DOMAIN,z6.cnzz.com
 - DOMAIN,z7.cnzz.com
 - DOMAIN,z8.cnzz.com
-- DOMAIN,z8lhtkgsjatk.n.adsco.re
 - DOMAIN,z9.cnzz.com
 - DOMAIN,zads.me.zing.vn
 - DOMAIN,zads.zedo.com

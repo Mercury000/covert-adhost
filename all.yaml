@@ -1,6 +1,6 @@
 #Mercury
 #10007
-#更新时间: 2026-12-28 13:15:13
+#更新时间: 2026-12-29 14:20:39
 payload:
 - DOMAIN,0.jump.shinyalto.pro
 - DOMAIN,0.r.msn.com
@@ -4052,6 +4052,7 @@ payload:
 - DOMAIN,aktivavaulten.pro
 - DOMAIN,albioncredmere-pro-sbs.pages.dev
 - DOMAIN,albioncredmere-sys.pro
+- DOMAIN,aldermorthane.pro
 - DOMAIN,algokinrix300.pro
 - DOMAIN,ali-ad.a.yximgs.com
 - DOMAIN,ali.cityads.com
@@ -4677,6 +4678,7 @@ payload:
 - DOMAIN,api.agrantsem.com
 - DOMAIN,api.aiclk.com
 - DOMAIN,api.aixifan.com
+- DOMAIN,api.allblock.app
 - DOMAIN,api.alphonso.tv
 - DOMAIN,api.altamob.com
 - DOMAIN,api.amplitude.com
@@ -5271,7 +5273,6 @@ payload:
 - DOMAIN,avanzax-click.pages.dev
 - DOMAIN,avast-downloads.com
 - DOMAIN,avazunativeads.com
-- DOMAIN,avelixio-pro.pages.dev
 - DOMAIN,avencrestfinancial.pro
 - DOMAIN,avera-ai.pro
 - DOMAIN,averonpro-click.pages.dev
@@ -5331,6 +5332,7 @@ payload:
 - DOMAIN,baiducdncmn3.inter.iqiyi.com
 - DOMAIN,baiducom.bj.bcebos.com
 - DOMAIN,ball88.mobi
+- DOMAIN,ballingermarkets.pro
 - DOMAIN,ban3ers.ero-advertising.com
 - DOMAIN,ban4ers.ero-advertising.com
 - DOMAIN,banjers.ero-advertising.com
@@ -5591,6 +5593,7 @@ payload:
 - DOMAIN,boombit-api.exponea.com
 - DOMAIN,boost-reaction-click.pages.dev
 - DOMAIN,boost2uaxid.pro
+- DOMAIN,boostlevora300.pro
 - DOMAIN,boostnivaro7software.pro
 - DOMAIN,boostplusoptexorexbot.pro
 - DOMAIN,bootstrap.upsight-api.com
@@ -5615,7 +5618,6 @@ payload:
 - DOMAIN,brenovalt.pro
 - DOMAIN,bricks.e.qq.com
 - DOMAIN,bridgeoos.com
-- DOMAIN,brightcapitgate-pro.pages.dev
 - DOMAIN,brightcredmere-au.pro
 - DOMAIN,brightmeshora.pro
 - DOMAIN,brightportvionexpro.pro
@@ -5662,6 +5664,7 @@ payload:
 - DOMAIN,business.cleverads.vn
 - DOMAIN,button-share.zalo.me
 - DOMAIN,buttons.googlesyndication.com
+- DOMAIN,buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 - DOMAIN,buylike.pro
 - DOMAIN,buysellads.com
 - DOMAIN,bvaplatformsystem.pro
@@ -6274,6 +6277,7 @@ payload:
 - DOMAIN,confirmation-advanced-pushv22-5460164.com
 - DOMAIN,confirmation-advanced-pushv33-0164.com
 - DOMAIN,confirmation-advanced-reserv-v13-119329000214.com
+- DOMAIN,confirmation-advanced-reserv-v485753325895.com
 - DOMAIN,confirmation-advanced-reserv-v6-188767.com
 - DOMAIN,congnb.analytics.saas-vn.network
 - DOMAIN,connect.247media.ads.link4ads.com
@@ -6832,6 +6836,8 @@ payload:
 - DOMAIN,emoticon.sns.iqiyi.com
 - DOMAIN,emporidraxa.pro
 - DOMAIN,ems.youku.com
+- DOMAIN,endifxmarket-pro.pages.dev
+- DOMAIN,endifxmarket.pro
 - DOMAIN,engine.4chan-ads.org
 - DOMAIN,engine.adspynet.com
 - DOMAIN,engine.adsupply.com
@@ -6997,6 +7003,7 @@ payload:
 - DOMAIN,fincoveary.pro
 - DOMAIN,fininvestpopolare.pro
 - DOMAIN,finisedjoin.pro
+- DOMAIN,finlockridge-pro.pages.dev
 - DOMAIN,finmeshika.pro
 - DOMAIN,finovestaire.pro
 - DOMAIN,fintevoxborse-pro.com
@@ -7279,7 +7286,6 @@ payload:
 - DOMAIN,goudloai-signalen.pro
 - DOMAIN,gouploads.nocoshop.ru
 - DOMAIN,gouploads.uploadbox.world
-- DOMAIN,gove-update.com
 - DOMAIN,gpt-protocol.pro
 - DOMAIN,gptrivaro.pro
 - DOMAIN,gr.adserver.yahoo.com
@@ -7375,6 +7381,7 @@ payload:
 - DOMAIN,helder-spaargenuur.pro
 - DOMAIN,helderborganisel.pro
 - DOMAIN,helderwinstode-click.pages.dev
+- DOMAIN,helmorixy-app-pro.pages.dev
 - DOMAIN,help.cnzz.com
 - DOMAIN,help.juicyads.com
 - DOMAIN,helvetiacoin.pro
@@ -8327,6 +8334,7 @@ payload:
 - DOMAIN,miav-cse.avlyun.com
 - DOMAIN,mibet.mobi
 - DOMAIN,mic.mob.com
+- DOMAIN,microsoft-365-office.openai-service.world
 - DOMAIN,microsoft-365-single.manago-ai.online
 - DOMAIN,microsoft-update.name
 - DOMAIN,microsoftadvertisingdevcenter.112.2o7.net
@@ -8722,7 +8730,6 @@ payload:
 - DOMAIN,okvip.pro
 - DOMAIN,olprofit.pro
 - DOMAIN,olx.sassadss.top
-- DOMAIN,olx.slsaadsss.top
 - DOMAIN,omgmta.play.aiseet.atianqi.com
 - DOMAIN,omgmta.play.cp81.ott.cibntv.net
 - DOMAIN,omgmta.play.ott.video.qq.com
@@ -10459,7 +10466,6 @@ payload:
 - DOMAIN,slideavonex400.pro
 - DOMAIN,slimads.vn
 - DOMAIN,slimhandelsplatform.pro
-- DOMAIN,slsaadsss.top
 - DOMAIN,sltint.adv.ott.cibntv.net
 - DOMAIN,slupiaswit.pro
 - DOMAIN,sm.domob.cn
@@ -10628,6 +10634,7 @@ payload:
 - DOMAIN,staging.sdkconfig.ad.xiaomi.srv
 - DOMAIN,staging.site.e.mi.com
 - DOMAIN,stakelispro300-click.pages.dev
+- DOMAIN,stakelotemax-app-pro.pages.dev
 - DOMAIN,stakemanerix6-pro.pages.dev
 - DOMAIN,stakemanerix6.pro
 - DOMAIN,stakemonry-ai.pro
@@ -11266,7 +11273,6 @@ payload:
 - DOMAIN,trourted.pro
 - DOMAIN,truevestoworthen.pro
 - DOMAIN,truly0-ad0.cfd
-- DOMAIN,truly1-ad63.cfd
 - DOMAIN,truly8-ad24.cfd
 - DOMAIN,truly9-ad58.cfd
 - DOMAIN,trustean-gpt.pro
@@ -11457,6 +11463,9 @@ payload:
 - DOMAIN,upush.res.meizu.com
 - DOMAIN,uqypxqdeadsld.com
 - DOMAIN,urban.adspirit.de
+- DOMAIN,urzadskarbowy-pl.com
+- DOMAIN,urzadskarbowy-sprawa.com
+- DOMAIN,urzadskarbowypl.com
 - DOMAIN,us-ads.openx.net
 - DOMAIN,us-east-1.dc.ads.linkedin.com
 - DOMAIN,us-east-1.prod.pr.analytics.console.aws.a2z.com
@@ -11621,6 +11630,8 @@ payload:
 - DOMAIN,veim.lrswl.com
 - DOMAIN,vela.iad-01.braze.com
 - DOMAIN,velmorino.pro
+- DOMAIN,velocitymarkets-app-pro.pages.dev
+- DOMAIN,velocitymarkets-app.pro
 - DOMAIN,veloraventica.pro
 - DOMAIN,veloxarelliz.pro
 - DOMAIN,veloxelazzix.pro
@@ -11637,6 +11648,7 @@ payload:
 - DOMAIN,verify.mob.com
 - DOMAIN,verixentrapro.pro
 - DOMAIN,vermeeratie.pro
+- DOMAIN,vexerirasadusel-click.pages.dev
 - DOMAIN,veyraaisoft.pro
 - DOMAIN,vfs.admaster.com.cn
 - DOMAIN,vg-ali-ad-track-sdk.mtgglobals.com
@@ -11664,7 +11676,6 @@ payload:
 - DOMAIN,videoads-cloud.rovio.com
 - DOMAIN,videoads.hotstar.com
 - DOMAIN,videoadstech.org
-- DOMAIN,videoleadsmachine.com
 - DOMAIN,videopush.baidu.com
 - DOMAIN,vietortradovin.pro
 - DOMAIN,view.adjust.com
@@ -12385,6 +12396,7 @@ payload:
 - DOMAIN,www.aktivavaulten.pro
 - DOMAIN,www.albioncredmere-pro-sbs.pages.dev
 - DOMAIN,www.albioncredmere-sys.pro
+- DOMAIN,www.aldermorthane.pro
 - DOMAIN,www.algokinrix300.pro
 - DOMAIN,www.alpenwertor.pro
 - DOMAIN,www.alphairos-gpt.pro
@@ -12456,7 +12468,6 @@ payload:
 - DOMAIN,www.avanyx.pro
 - DOMAIN,www.avanzax-click.pages.dev
 - DOMAIN,www.avast-downloads.com
-- DOMAIN,www.avelixio-pro.pages.dev
 - DOMAIN,www.avencrestfinancial.pro
 - DOMAIN,www.avera-ai.pro
 - DOMAIN,www.averonpro-click.pages.dev
@@ -12473,6 +12484,7 @@ payload:
 - DOMAIN,www.ayda-system.pro
 - DOMAIN,www.aziovale.pro
 - DOMAIN,www.bafilerinix-pro.com
+- DOMAIN,www.ballingermarkets.pro
 - DOMAIN,www.ban3ers.ero-advertising.com
 - DOMAIN,www.ban4ers.ero-advertising.com
 - DOMAIN,www.banjers.ero-advertising.com
@@ -12553,6 +12565,7 @@ payload:
 - DOMAIN,www.bonnafeobligoria.pro
 - DOMAIN,www.boost-reaction-click.pages.dev
 - DOMAIN,www.boost2uaxid.pro
+- DOMAIN,www.boostlevora300.pro
 - DOMAIN,www.boostnivaro7software.pro
 - DOMAIN,www.boostplusoptexorexbot.pro
 - DOMAIN,www.boreal-yieldgrove.pro
@@ -12566,7 +12579,6 @@ payload:
 - DOMAIN,www.brekutiossoftware-pro.pages.dev
 - DOMAIN,www.brellontitarleon.pro
 - DOMAIN,www.brenovalt.pro
-- DOMAIN,www.brightcapitgate-pro.pages.dev
 - DOMAIN,www.brightcredmere-au.pro
 - DOMAIN,www.brightmeshora.pro
 - DOMAIN,www.brightportvionexpro.pro
@@ -12587,6 +12599,7 @@ payload:
 - DOMAIN,www.bulwarkyieldstone.pro
 - DOMAIN,www.bumirosteffa.pro
 - DOMAIN,www.bursivexsoftware.pro
+- DOMAIN,www.buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 - DOMAIN,www.buycheapadvertising.com
 - DOMAIN,www.buylike.pro
 - DOMAIN,www.bvaplatformsystem.pro
@@ -12678,6 +12691,7 @@ payload:
 - DOMAIN,www.confirmation-advanced-pushv22-5460164.com
 - DOMAIN,www.confirmation-advanced-pushv33-0164.com
 - DOMAIN,www.confirmation-advanced-reserv-v13-119329000214.com
+- DOMAIN,www.confirmation-advanced-reserv-v485753325895.com
 - DOMAIN,www.confirmation-advanced-reserv-v6-188767.com
 - DOMAIN,www.consanferoai-click.pages.dev
 - DOMAIN,www.contactroads.space
@@ -12797,6 +12811,8 @@ payload:
 - DOMAIN,www.ellads.com
 - DOMAIN,www.elmundodr.pro
 - DOMAIN,www.emporidraxa.pro
+- DOMAIN,www.endifxmarket-pro.pages.dev
+- DOMAIN,www.endifxmarket.pro
 - DOMAIN,www.entlebuchbote.pro
 - DOMAIN,www.eparvoia.pro
 - DOMAIN,www.epicgameads.com
@@ -12850,6 +12866,7 @@ payload:
 - DOMAIN,www.fincoveary.pro
 - DOMAIN,www.fininvestpopolare.pro
 - DOMAIN,www.finisedjoin.pro
+- DOMAIN,www.finlockridge-pro.pages.dev
 - DOMAIN,www.finmeshika.pro
 - DOMAIN,www.finovestaire.pro
 - DOMAIN,www.fintevoxborse-pro.com
@@ -12945,7 +12962,6 @@ payload:
 - DOMAIN,www.gorcezew.pro
 - DOMAIN,www.gorman-pro-it.com
 - DOMAIN,www.goudloai-signalen.pro
-- DOMAIN,www.gove-update.com
 - DOMAIN,www.gpt-protocol.pro
 - DOMAIN,www.gptrivaro.pro
 - DOMAIN,www.gramvantaai-click.pages.dev
@@ -12983,6 +12999,7 @@ payload:
 - DOMAIN,www.helder-spaargenuur.pro
 - DOMAIN,www.helderborganisel.pro
 - DOMAIN,www.helderwinstode-click.pages.dev
+- DOMAIN,www.helmorixy-app-pro.pages.dev
 - DOMAIN,www.helvetiacoin.pro
 - DOMAIN,www.hexalon-ai-pro.com
 - DOMAIN,www.hidroelectrica.pro
@@ -13166,6 +13183,7 @@ payload:
 - DOMAIN,www.meritexia.pro
 - DOMAIN,www.meritflowen.pro
 - DOMAIN,www.miami.ero-advertising.com
+- DOMAIN,www.microsoft-365-office.openai-service.world
 - DOMAIN,www.microsoft-365-single.manago-ai.online
 - DOMAIN,www.microsoft-update.name
 - DOMAIN,www.microtravail.pro
@@ -13606,6 +13624,7 @@ payload:
 - DOMAIN,www.stablevaultix-pro.pages.dev
 - DOMAIN,www.stablexsoftware.pro
 - DOMAIN,www.stakelispro300-click.pages.dev
+- DOMAIN,www.stakelotemax-app-pro.pages.dev
 - DOMAIN,www.stakemanerix6-pro.pages.dev
 - DOMAIN,www.stakemanerix6.pro
 - DOMAIN,www.stakemonry-ai.pro
@@ -13734,7 +13753,6 @@ payload:
 - DOMAIN,www.trueshelterju.pro
 - DOMAIN,www.truevestoworthen.pro
 - DOMAIN,www.truly0-ad0.cfd
-- DOMAIN,www.truly1-ad63.cfd
 - DOMAIN,www.truly8-ad24.cfd
 - DOMAIN,www.truly9-ad58.cfd
 - DOMAIN,www.trustean-gpt.pro
@@ -13768,6 +13786,9 @@ payload:
 - DOMAIN,www.update.powered-claude.com
 - DOMAIN,www.update.sledz-pl.cc
 - DOMAIN,www.update.sledz-pl.live
+- DOMAIN,www.urzadskarbowy-pl.com
+- DOMAIN,www.urzadskarbowy-sprawa.com
+- DOMAIN,www.urzadskarbowypl.com
 - DOMAIN,www.usadserver.com
 - DOMAIN,www.users.ero-advertising.com
 - DOMAIN,www.vadelenor-tr.pro
@@ -13797,6 +13818,8 @@ payload:
 - DOMAIN,www.vathys-meridosaneia.pro
 - DOMAIN,www.vaultjinai-click.pages.dev
 - DOMAIN,www.velmorino.pro
+- DOMAIN,www.velocitymarkets-app-pro.pages.dev
+- DOMAIN,www.velocitymarkets-app.pro
 - DOMAIN,www.veloraventica.pro
 - DOMAIN,www.veloxarelliz.pro
 - DOMAIN,www.veloxelazzix.pro
@@ -13809,8 +13832,8 @@ payload:
 - DOMAIN,www.veltrixresena.pro
 - DOMAIN,www.verixentrapro.pro
 - DOMAIN,www.vermeeratie.pro
+- DOMAIN,www.vexerirasadusel-click.pages.dev
 - DOMAIN,www.veyraaisoft.pro
-- DOMAIN,www.videoleadsmachine.com
 - DOMAIN,www.vietortradovin.pro
 - DOMAIN,www.villowkapitwic.pro
 - DOMAIN,www.vinci-ai.pro
@@ -13899,7 +13922,6 @@ payload:
 - DOMAIN,www.zenit-ai.pro
 - DOMAIN,www.zeniterifrancesoftware.pro
 - DOMAIN,www.zenithaccessnetwork.pro
-- DOMAIN,www.zenithinverix-pro.pages.dev
 - DOMAIN,www.zenithwertstead.pro
 - DOMAIN,www.zenkarivo-pro.com
 - DOMAIN,www.zentorkraft.pro
@@ -14143,7 +14165,6 @@ payload:
 - DOMAIN,zenit-ai.pro
 - DOMAIN,zeniterifrancesoftware.pro
 - DOMAIN,zenithaccessnetwork.pro
-- DOMAIN,zenithinverix-pro.pages.dev
 - DOMAIN,zenithwertstead.pro
 - DOMAIN,zenkarivo-pro.com
 - DOMAIN,zentorkraft.pro

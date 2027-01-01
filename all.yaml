@@ -1,6 +1,6 @@
 #Mercury
 #10007
-#更新时间: 2026-12-31 13:29:02
+#更新时间: 2027-01-01 22:42:00
 payload:
 - DOMAIN,0.jump.shinyalto.pro
 - DOMAIN,0.r.msn.com
@@ -5216,6 +5216,7 @@ payload:
 - DOMAIN,assets.deployads.com
 - DOMAIN,astat.bugly.qq.com
 - DOMAIN,astraaicapital-pro.pages.dev
+- DOMAIN,astronetech-click.pages.dev
 - DOMAIN,aswpsdkus.com
 - DOMAIN,at-adserver.alltop.com
 - DOMAIN,at.umeng.com
@@ -6513,6 +6514,7 @@ payload:
 - DOMAIN,de.pandora.xiaomi.com
 - DOMAIN,de1-bid.adsrvr.org
 - DOMAIN,decenterads.com
+- DOMAIN,dedikowintech-click.pages.dev
 - DOMAIN,deepyieldsteadsystem.digital
 - DOMAIN,default.cn.sz.wagbridge.ad.alibabacorp.com
 - DOMAIN,default.cn.wagbridge.ad.alibabacorp.com
@@ -7914,6 +7916,7 @@ payload:
 - DOMAIN,kapital-one.pro
 - DOMAIN,kapitalinsight.pro
 - DOMAIN,kapitaplusai.pro
+- DOMAIN,kapwecs-pro.pages.dev
 - DOMAIN,karna-dexeris.pro
 - DOMAIN,kayit-oi.pro
 - DOMAIN,kbcsystemsystem.pro
@@ -7944,6 +7947,7 @@ payload:
 - DOMAIN,kompasads.com
 - DOMAIN,konkotr4ncheeth-ai.pro
 - DOMAIN,koprzywiankahejnal.pro
+- DOMAIN,kordowasoft-pro.pages.dev
 - DOMAIN,kormos-timisio.pro
 - DOMAIN,kpstaticbj.wx.ckjr001.com
 - DOMAIN,kratos-ai.pro
@@ -9239,6 +9243,7 @@ payload:
 - DOMAIN,pei-ads.thesmokingjacket.com
 - DOMAIN,peilkoers-advisors.com
 - DOMAIN,peilkoersadvisors-ai.com
+- DOMAIN,peluxivopiniones.pro
 - DOMAIN,peluxivresena.pro
 - DOMAIN,pemexinvest.pro
 - DOMAIN,pemtairitoads.net
@@ -9609,6 +9614,7 @@ payload:
 - DOMAIN,quantivafinance-advisory.com
 - DOMAIN,quantuaitrader.pro
 - DOMAIN,quantum-ai-solution.pro
+- DOMAIN,quantum-matrix-click.pages.dev
 - DOMAIN,quantum-rise.pro
 - DOMAIN,quantumaitechnology.pro
 - DOMAIN,quantumleap-ai.pro
@@ -10133,6 +10139,7 @@ payload:
 - DOMAIN,sanniolanterna.pro
 - DOMAIN,sanniosignale.pro
 - DOMAIN,sanniovedetta.pro
+- DOMAIN,santixai-click.pages.dev
 - DOMAIN,sanzornica.pro
 - DOMAIN,sapi.ads.oppomobile.com
 - DOMAIN,sargas.iad-03.braze.com
@@ -11665,6 +11672,7 @@ payload:
 - DOMAIN,veim.lrswl.com
 - DOMAIN,vela.iad-01.braze.com
 - DOMAIN,velmorino.pro
+- DOMAIN,velmyrixqorinel.pro
 - DOMAIN,velocitymarkets-app-pro.pages.dev
 - DOMAIN,velocitymarkets-app.pro
 - DOMAIN,veloraventica.pro
@@ -12041,6 +12049,7 @@ payload:
 - DOMAIN,w8.gskwai.com
 - DOMAIN,w9.gskwai.com
 - DOMAIN,wa.gtimg.com
+- DOMAIN,waerdisystem-click.pages.dev
 - DOMAIN,wager.dm
 - DOMAIN,wahacondrax.iad-03.braze.com
 - DOMAIN,walle.bayescom.com
@@ -12480,6 +12489,7 @@ payload:
 - DOMAIN,www.ascesaluxerise.pro
 - DOMAIN,www.aselsan.pro
 - DOMAIN,www.astraaicapital-pro.pages.dev
+- DOMAIN,www.astronetech-click.pages.dev
 - DOMAIN,www.ata.ero-advertising.com
 - DOMAIN,www.atarax-500.pro
 - DOMAIN,www.atjleads.com
@@ -12789,6 +12799,7 @@ payload:
 - DOMAIN,www.dbta.ero-advertising.com
 - DOMAIN,www.dcfeed.datedeskads.com
 - DOMAIN,www.dctrk.datedeskads.com
+- DOMAIN,www.dedikowintech-click.pages.dev
 - DOMAIN,www.deepyieldsteadsystem.digital
 - DOMAIN,www.denierac-rentecourt.pro
 - DOMAIN,www.denieracrentecourt.pro
@@ -13126,6 +13137,7 @@ payload:
 - DOMAIN,www.kapital-one.pro
 - DOMAIN,www.kapitalinsight.pro
 - DOMAIN,www.kapitaplusai.pro
+- DOMAIN,www.kapwecs-pro.pages.dev
 - DOMAIN,www.karna-dexeris.pro
 - DOMAIN,www.kayit-oi.pro
 - DOMAIN,www.kbcsystemsystem.pro
@@ -13145,6 +13157,7 @@ payload:
 - DOMAIN,www.kofinance.pro
 - DOMAIN,www.konkotr4ncheeth-ai.pro
 - DOMAIN,www.koprzywiankahejnal.pro
+- DOMAIN,www.kordowasoft-pro.pages.dev
 - DOMAIN,www.kormos-timisio.pro
 - DOMAIN,www.kratos-ai.pro
 - DOMAIN,www.krugulagrina.pro
@@ -13394,6 +13407,7 @@ payload:
 - DOMAIN,www.pecul-admin.pro
 - DOMAIN,www.peilkoers-advisors.com
 - DOMAIN,www.peilkoersadvisors-ai.com
+- DOMAIN,www.peluxivopiniones.pro
 - DOMAIN,www.peluxivresena.pro
 - DOMAIN,www.pemexinvest.pro
 - DOMAIN,www.pensabourse.pro
@@ -13515,6 +13529,7 @@ payload:
 - DOMAIN,www.quantivafinance-advisory.com
 - DOMAIN,www.quantuaitrader.pro
 - DOMAIN,www.quantum-ai-solution.pro
+- DOMAIN,www.quantum-matrix-click.pages.dev
 - DOMAIN,www.quantum-rise.pro
 - DOMAIN,www.quantumaitechnology.pro
 - DOMAIN,www.quantumleap-ai.pro
@@ -13608,6 +13623,7 @@ payload:
 - DOMAIN,www.sanniolanterna.pro
 - DOMAIN,www.sanniosignale.pro
 - DOMAIN,www.sanniovedetta.pro
+- DOMAIN,www.santixai-click.pages.dev
 - DOMAIN,www.sanzornica.pro
 - DOMAIN,www.sassoguadanzo.pro
 - DOMAIN,www.saurenance.pro
@@ -13890,6 +13906,7 @@ payload:
 - DOMAIN,www.vathys-meridosaneia.pro
 - DOMAIN,www.vaultjinai-click.pages.dev
 - DOMAIN,www.velmorino.pro
+- DOMAIN,www.velmyrixqorinel.pro
 - DOMAIN,www.velocitymarkets-app-pro.pages.dev
 - DOMAIN,www.velocitymarkets-app.pro
 - DOMAIN,www.veloraventica.pro
@@ -13932,6 +13949,7 @@ payload:
 - DOMAIN,www.vyk.admaster.com.cn
 - DOMAIN,www.vynosifytech.pro
 - DOMAIN,www.vyplatatrznikov.pro
+- DOMAIN,www.waerdisystem-click.pages.dev
 - DOMAIN,www.wager.dm
 - DOMAIN,www.wartazew.pro
 - DOMAIN,www.waymark-equitio.pro
@@ -13998,6 +14016,7 @@ payload:
 - DOMAIN,www.zenithwertstead.pro
 - DOMAIN,www.zenkarivo-pro.com
 - DOMAIN,www.zentorkraft.pro
+- DOMAIN,www.zentrixopiniones.pro
 - DOMAIN,www.zentrixresena.pro
 - DOMAIN,www.zetahaybano.pro
 - DOMAIN,www.zhorimavely.pro
@@ -14240,6 +14259,7 @@ payload:
 - DOMAIN,zenithwertstead.pro
 - DOMAIN,zenkarivo-pro.com
 - DOMAIN,zentorkraft.pro
+- DOMAIN,zentrixopiniones.pro
 - DOMAIN,zentrixresena.pro
 - DOMAIN,zetahaybano.pro
 - DOMAIN,zeus.ad.intl.xiaomi.com
